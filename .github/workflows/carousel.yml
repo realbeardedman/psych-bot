@@ -1,0 +1,95 @@
+name: Psychology carousel
+
+on:
+  schedule:
+    - cron: "17 16 * * *"     # daily 16:17 Berlin = 10:17 New York, 15:17 London
+      timezone: Europe/Berlin
+  workflow_dispatch:
+    inputs:
+      modus:
+        description: "What should happen?"
+        type: choice
+        default: testlauf
+        options:
+          - testlauf               # create 1 carousel and offer it for download, do NOT post
+          - posten                 # create 1 carousel and publish it
+          - startpaket             # create several carousels in queue/ for review, do NOT post
+          - warteschlange_posten   # publish everything in queue/
+          - verbindung_pruefen     # test Instagram access and show IG_USER_ID
+      anzahl:
+        description: "Number of carousels in the starter pack"
+        default: "3"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: carousel
+  cancel-in-progress: false
+
+env:
+  GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+  CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+  CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+  IG_USER_ID: ${{ secrets.IG_USER_ID }}
+  IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+  IG_EXPECTED_USERNAME: ${{ vars.IG_EXPECTED_USERNAME }}
+  SCHEDULED: ${{ github.event_name == 'schedule' }}
+  MODUS: ${{ github.event_name == 'schedule' && 'posten' || inputs.modus }}
+
+jobs:
+  run:
+    # Scheduled runs only when the repository variable AUTO_PUBLISH is "true".
+    if: github.event_name != 'schedule' || vars.AUTO_PUBLISH == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          git config user.name "carousel-bot"
+          git config user.email "carousel-bot@users.noreply.github.com"
+
+      - name: Tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Check connection
+        if: env.MODUS == 'verbindung_pruefen'
+        run: python bot.py check
+
+      - name: Daily carousel
+        if: env.MODUS == 'testlauf' || env.MODUS == 'posten'
+        run: |
+          python bot.py prepare
+          if [ "$MODUS" = "posten" ]; then python bot.py publish; fi
+
+      - name: Starter pack
+        if: env.MODUS == 'startpaket'
+        run: python bot.py startpaket "${{ inputs.anzahl || '3' }}"
+
+      - name: Publish queue
+        if: env.MODUS == 'warteschlange_posten'
+        run: python bot.py queue
+
+      - name: Offer result for download
+        if: always() && (hashFiles('out/**') != '' || hashFiles('queue/**') != '')
+        uses: actions/upload-artifact@v4
+        with:
+          name: result-${{ env.MODUS }}-${{ github.run_number }}
+          path: |
+            out/
+            queue/
+          retention-days: 14
+
+      - name: Save state
+        if: always() && (env.MODUS == 'posten' || env.MODUS == 'startpaket' || env.MODUS == 'warteschlange_posten')
+        run: |
+          git add -A state queue media 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "carousel: ${MODUS} $(date -u +%F)"
+          git pull --rebase -q && git push

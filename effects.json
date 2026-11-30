@@ -1,0 +1,731 @@
+[
+ {
+  "id": "spotlight-effect",
+  "name": "The Spotlight Effect",
+  "gist": "We overestimate how much other people notice our looks, mistakes and awkward moments.",
+  "study": "Students walked into a room wearing an embarrassing T-shirt. They guessed about half of the people there would notice it. Only about a quarter actually did.",
+  "cite": "Gilovich, Medvec & Savitsky (2000)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "illusion-of-transparency",
+  "name": "The Illusion of Transparency",
+  "gist": "We think our nervousness and inner feelings are far more visible to others than they really are.",
+  "study": "People who gave a short speech or told a lie believed observers could clearly see their nervousness or deception. The observers noticed much less than the speakers expected.",
+  "cite": "Gilovich, Savitsky & Medvec (1998)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "liking-gap",
+  "name": "The Liking Gap",
+  "gist": "After a conversation, we underestimate how much the other person liked us.",
+  "study": "Strangers who chatted for a few minutes consistently believed their partner liked them less than the partner actually did. The gap appeared in labs, in a workshop and among new college roommates.",
+  "cite": "Boothby, Cooney, Sandstrom & Clark (2018)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "beautiful-mess",
+  "name": "The Beautiful Mess Effect",
+  "gist": "Showing vulnerability looks braver and more likable to others than it feels to ourselves.",
+  "study": "People rated other people's admissions of mistakes or feelings as more positive and courageous than they expected the same admissions to look when they made them.",
+  "cite": "Bruk, Scholl & Bless (2018)",
+  "evidence": "moderate",
+  "note": ""
+ },
+ {
+  "id": "pratfall-effect",
+  "name": "The Pratfall Effect",
+  "gist": "A small blunder can make a competent person more likable.",
+  "study": "Listeners heard a recording of a highly skilled quiz contestant. When he spilled coffee on himself at the end, they rated him as more likable. The same blunder made an average contestant less likable.",
+  "cite": "Aronson, Willerman & Floyd (1966)",
+  "evidence": "moderate",
+  "note": ""
+ },
+ {
+  "id": "ben-franklin-effect",
+  "name": "The Ben Franklin Effect",
+  "gist": "Doing someone a favor can make you like them more.",
+  "study": "Participants who won money in an experiment were asked by the researcher to return it as a personal favor. They later liked him more than participants who were not asked.",
+  "cite": "Jecker & Landy (1969)",
+  "evidence": "moderate",
+  "note": "The original study was small; the idea fits well with research on cognitive dissonance."
+ },
+ {
+  "id": "halo-effect",
+  "name": "The Halo Effect",
+  "gist": "One positive trait colors how we judge everything else about a person.",
+  "study": "Students watched the same lecturer act either warm or cold. When he was warm, they rated his appearance, mannerisms and accent as more appealing, and they did not realize his warmth had influenced them.",
+  "cite": "Nisbett & Wilson (1977)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "fundamental-attribution-error",
+  "name": "The Fundamental Attribution Error",
+  "gist": "We explain other people's behavior by their character and underestimate the situation they are in.",
+  "study": "Readers judged essay writers' true opinions from their essays, even after being told the writers had been assigned which side to argue.",
+  "cite": "Jones & Harris (1967)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "false-consensus",
+  "name": "The False Consensus Effect",
+  "gist": "We overestimate how many people share our opinions and choices.",
+  "study": "Students were asked to walk around campus wearing a large sign reading 'Eat at Joe's'. Whether they agreed or refused, most believed the majority of others would make the same choice they did.",
+  "cite": "Ross, Greene & House (1977)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "curse-of-knowledge",
+  "name": "The Curse of Knowledge",
+  "gist": "Once we know something, it is hard to imagine not knowing it.",
+  "study": "People tapped out the rhythm of well-known songs on a table. They expected listeners to recognize about half of them. Listeners identified only about 3 of 120.",
+  "cite": "Newton (1990)",
+  "evidence": "moderate",
+  "note": "This finding comes from a doctoral dissertation; the broader effect is well documented."
+ },
+ {
+  "id": "better-than-average",
+  "name": "The Better-Than-Average Effect",
+  "gist": "Most of us believe we are above average at most things.",
+  "study": "In a survey of drivers, about 88% of American students rated themselves as safer than the median driver, which is mathematically impossible.",
+  "cite": "Svenson (1981)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "bias-blind-spot",
+  "name": "The Bias Blind Spot",
+  "gist": "We recognize biases in other people much more easily than in ourselves.",
+  "study": "People rated themselves as less susceptible than the average person to a whole list of common thinking biases.",
+  "cite": "Pronin, Lin & Ross (2002)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "self-serving-bias",
+  "name": "The Self-Serving Bias",
+  "gist": "We credit our successes to ourselves and blame our failures on circumstances.",
+  "study": "A meta-analysis of 266 studies found this pattern across many ages and cultures.",
+  "cite": "Mezulis, Abramson, Hyde & Hankin (2004)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "barnum-effect",
+  "name": "The Barnum Effect",
+  "gist": "Vague, general descriptions feel strangely personal.",
+  "study": "Students received what they believed was their personal personality profile and rated it highly accurate, about 4.3 out of 5. Every student had received the same text, assembled largely from horoscopes.",
+  "cite": "Forer (1949)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "impostor-phenomenon",
+  "name": "The Impostor Phenomenon",
+  "gist": "Capable people often feel like frauds who will be 'found out'.",
+  "study": "Psychologists described the pattern after working with over 150 high-achieving women who attributed their success to luck or to others overestimating them.",
+  "cite": "Clance & Imes (1978)",
+  "evidence": "moderate",
+  "note": "Later research shows that people of all genders experience it."
+ },
+ {
+  "id": "cheerleader-effect",
+  "name": "The Cheerleader Effect",
+  "gist": "Faces look a little more attractive in a group than alone.",
+  "study": "People rated the same faces as more attractive when they saw them in a group photo than when they saw them on their own.",
+  "cite": "Walker & Vul (2014)",
+  "evidence": "moderate",
+  "note": "Later studies found the effect is real but small."
+ },
+ {
+  "id": "name-letter-effect",
+  "name": "The Name-Letter Effect",
+  "gist": "We like the letters in our own name more than other letters.",
+  "study": "Across several European languages, people rated the letters of their own name more favorably than other letters of the alphabet.",
+  "cite": "Nuttin (1985)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "conformity",
+  "name": "Conformity",
+  "gist": "We go along with a group, even when the group is clearly wrong.",
+  "study": "In a line-length task with an obvious answer, actors in the room gave the same wrong answer. Participants went along with them on about a third of the trials, and about three quarters conformed at least once.",
+  "cite": "Asch (1956)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "bystander-effect",
+  "name": "The Bystander Effect",
+  "gist": "The more people who see a problem, the less responsible each one feels to act.",
+  "study": "Students who believed they were the only one hearing a fellow student in distress over an intercom went to help far more often than those who believed four others were also listening.",
+  "cite": "Darley & Latané (1968)",
+  "evidence": "moderate",
+  "note": "A 2019 study of real CCTV footage found that in public conflicts someone usually does step in."
+ },
+ {
+  "id": "social-loafing",
+  "name": "Social Loafing",
+  "gist": "We put in less effort when we work as part of a group.",
+  "study": "People asked to clap and shout as loudly as possible produced less noise per person in groups than alone, even when they only believed others were joining in.",
+  "cite": "Latané, Williams & Harkins (1979)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "reciprocity",
+  "name": "Reciprocity",
+  "gist": "When someone gives us something, we feel an urge to give something back.",
+  "study": "Participants who received an unexpected soda from another 'participant' (actually a researcher) later bought about twice as many raffle tickets from him as those who got nothing.",
+  "cite": "Regan (1971)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "foot-in-the-door",
+  "name": "The Foot-in-the-Door Technique",
+  "gist": "Saying yes to a small request makes us more likely to say yes to a bigger one.",
+  "study": "Homeowners who had first agreed to a small request were far more likely to later accept a large, unattractive 'Drive Carefully' sign on their lawn (76% versus about 17%).",
+  "cite": "Freedman & Fraser (1966)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "door-in-the-face",
+  "name": "The Door-in-the-Face Technique",
+  "gist": "After we turn down a big request, we are more likely to accept a smaller one.",
+  "study": "Students first asked to volunteer two hours a week for two years all refused. They were then much more likely to agree to a one-afternoon task than students asked only the small favor (50% versus about 17%).",
+  "cite": "Cialdini et al. (1975)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "cognitive-dissonance",
+  "name": "Cognitive Dissonance",
+  "gist": "When our actions and beliefs clash, we often change the belief.",
+  "study": "Students who were paid $1 to tell someone a boring task was fun later rated the task as more enjoyable than students paid $20 to say the same.",
+  "cite": "Festinger & Carlsmith (1959)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "reactance",
+  "name": "Reactance",
+  "gist": "Being told we can't have something makes us want it more.",
+  "study": "After a ban on phosphate laundry detergents in Miami, residents rated the banned detergents as more effective than people in a city without the ban.",
+  "cite": "Mazis, Settle & Leslie (1973)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "scarcity",
+  "name": "The Scarcity Effect",
+  "gist": "Things seem more valuable when they are rare.",
+  "study": "People rated identical cookies as more desirable when there were only two in the jar than when there were ten.",
+  "cite": "Worchel, Lee & Adewole (1975)",
+  "evidence": "moderate",
+  "note": ""
+ },
+ {
+  "id": "overjustification",
+  "name": "The Overjustification Effect",
+  "gist": "Rewarding something we already enjoy can make us enjoy it less.",
+  "study": "Preschoolers who expected a certificate for drawing later spent less free time drawing than children who had drawn without expecting a reward.",
+  "cite": "Lepper, Greene & Nisbett (1973)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "talking-to-strangers",
+  "name": "Undersociality",
+  "gist": "We underestimate how pleasant it is to talk to strangers.",
+  "study": "Commuters asked to talk to a stranger on the train reported a more pleasant ride than those asked to sit alone. Most people had predicted the opposite.",
+  "cite": "Epley & Schroeder (2014)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "gratitude-underestimation",
+  "name": "The Gratitude Gap",
+  "gist": "We underestimate how much a thank-you means to the person receiving it.",
+  "study": "People who wrote thank-you letters underestimated how surprised and happy the recipients would feel and overestimated how awkward the recipients would find it.",
+  "cite": "Kumar & Epley (2018)",
+  "evidence": "moderate",
+  "note": ""
+ },
+ {
+  "id": "anchoring",
+  "name": "Anchoring",
+  "gist": "The first number we see pulls our later estimates toward it.",
+  "study": "Participants watched a wheel of fortune stop at 10 or 65 and then estimated the share of African countries in the United Nations. Those who saw 65 gave much higher estimates (median 45% versus 25%).",
+  "cite": "Tversky & Kahneman (1974)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "framing-effect",
+  "name": "The Framing Effect",
+  "gist": "The same facts, worded differently, lead to different choices.",
+  "study": "Most people chose a disease program described as '200 of 600 people will be saved'. Most rejected the identical program described as '400 of 600 people will die'.",
+  "cite": "Tversky & Kahneman (1981)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "loss-aversion",
+  "name": "Loss Aversion",
+  "gist": "Losing something hurts more than gaining the same thing feels good.",
+  "study": "Research on prospect theory found that people typically need a possible gain roughly twice as large as a possible loss before they accept a 50/50 bet.",
+  "cite": "Kahneman & Tversky (1979); Tversky & Kahneman (1992)",
+  "evidence": "moderate",
+  "note": "The exact size of the effect is still debated."
+ },
+ {
+  "id": "endowment-effect",
+  "name": "The Endowment Effect",
+  "gist": "We value things more as soon as they are ours.",
+  "study": "Students given a coffee mug asked roughly twice as much to sell it as other students were willing to pay for the same mug.",
+  "cite": "Kahneman, Knetsch & Thaler (1990)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "sunk-cost",
+  "name": "The Sunk Cost Fallacy",
+  "gist": "We keep investing in something because of what we have already spent.",
+  "study": "Theater-goers who had paid full price for a season ticket attended more plays in the following months than those who had randomly received a discount.",
+  "cite": "Arkes & Blumer (1985)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "decoy-effect",
+  "name": "The Decoy Effect",
+  "gist": "Adding a clearly worse option makes a similar option look better.",
+  "study": "Adding a third option that was inferior to one choice but not the other increased the share of people picking the option it made look good.",
+  "cite": "Huber, Payne & Puto (1982)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "choice-overload",
+  "name": "Choice Overload",
+  "gist": "Too many options can make it harder to choose at all.",
+  "study": "In a supermarket, a tasting stand with 24 jams attracted more visitors, but only about 3% bought one. With 6 jams, about 30% bought one.",
+  "cite": "Iyengar & Lepper (2000)",
+  "evidence": "mixed",
+  "note": "A 2010 meta-analysis found the average effect close to zero; it seems to depend strongly on the situation."
+ },
+ {
+  "id": "present-bias",
+  "name": "Present Bias",
+  "gist": "We give the present much more weight than the future.",
+  "study": "People demanded a much higher interest rate to wait one month for money than to wait one year or ten years.",
+  "cite": "Thaler (1981)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "status-quo-bias",
+  "name": "The Status Quo Bias",
+  "gist": "We tend to stick with whatever is already in place.",
+  "study": "In decision experiments, people chose an option more often when it was presented as the current state. Employees also mostly kept their existing health plans even when better ones were offered.",
+  "cite": "Samuelson & Zeckhauser (1988)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "default-effect",
+  "name": "The Default Effect",
+  "gist": "Whatever happens if we do nothing tends to be what we choose.",
+  "study": "Consent to organ donation was dramatically higher in European countries with an opt-out default than in similar countries with an opt-in default.",
+  "cite": "Johnson & Goldstein (2003)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "planning-fallacy",
+  "name": "The Planning Fallacy",
+  "gist": "We underestimate how long our own tasks will take, even when we have been late before.",
+  "study": "Students predicted their thesis would take about 34 days. It actually took about 56 days, and fewer than a third finished by their own estimate.",
+  "cite": "Buehler, Griffin & Ross (1994)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "choice-supportive",
+  "name": "Choice-Supportive Bias",
+  "gist": "We remember our decisions as better than they were.",
+  "study": "After choosing between two options, people misattributed more positive features to the option they chose and more negative features to the one they rejected.",
+  "cite": "Mather, Shafir & Johnson (2000)",
+  "evidence": "moderate",
+  "note": ""
+ },
+ {
+  "id": "goal-gradient",
+  "name": "The Goal-Gradient Effect",
+  "gist": "We speed up as we get closer to a goal.",
+  "study": "Coffee-shop customers bought coffee more often the closer they got to a free drink on their loyalty card.",
+  "cite": "Kivetz, Urminsky & Zheng (2006)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "endowed-progress",
+  "name": "The Endowed Progress Effect",
+  "gist": "A head start makes us more likely to finish.",
+  "study": "Car wash customers got a card needing 8 stamps, or a card needing 10 stamps with 2 already filled in. Same work. The head-start group completed their cards far more often (34% versus 19%).",
+  "cite": "Nunes & Drèze (2006)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "labor-illusion",
+  "name": "The Labor Illusion",
+  "gist": "Seeing effort makes us value the result more.",
+  "study": "People preferred a travel search site that showed it was working, even with a longer wait, over one that showed results instantly.",
+  "cite": "Buell & Norton (2011)",
+  "evidence": "moderate",
+  "note": ""
+ },
+ {
+  "id": "fresh-start",
+  "name": "The Fresh Start Effect",
+  "gist": "New beginnings make us more motivated to change.",
+  "study": "Gym visits and online searches for 'diet' rose after temporal landmarks like the start of a week, a month, a new year or a birthday.",
+  "cite": "Dai, Milkman & Riis (2014)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "mere-urgency",
+  "name": "The Mere Urgency Effect",
+  "gist": "We pick urgent tasks over important ones, even when the important ones pay off more.",
+  "study": "People chose tasks with a short deadline over tasks with a longer deadline and a bigger reward, even when both took the same effort.",
+  "cite": "Zhu, Yang & Hsee (2018)",
+  "evidence": "moderate",
+  "note": ""
+ },
+ {
+  "id": "processing-fluency",
+  "name": "Processing Fluency",
+  "gist": "Things that are easy to process feel more true, likable and trustworthy.",
+  "study": "Newly listed company stocks with easy-to-pronounce names outperformed stocks with hard-to-pronounce names shortly after going public.",
+  "cite": "Alter & Oppenheimer (2006)",
+  "evidence": "moderate",
+  "note": ""
+ },
+ {
+  "id": "ostrich-effect",
+  "name": "The Ostrich Effect",
+  "gist": "We avoid information that might be bad news.",
+  "study": "Investors checked their account balances more often when markets were rising and less often when markets were falling.",
+  "cite": "Karlsson, Loewenstein & Seppi (2009)",
+  "evidence": "moderate",
+  "note": ""
+ },
+ {
+  "id": "projection-bias",
+  "name": "Projection Bias",
+  "gist": "We assume our future self will feel the way we feel right now.",
+  "study": "Office workers choosing a snack to receive a week later picked unhealthy snacks more often when they were hungry at the moment of choosing.",
+  "cite": "Read & van Leeuwen (1998)",
+  "evidence": "moderate",
+  "note": ""
+ },
+ {
+  "id": "peak-end-rule",
+  "name": "The Peak-End Rule",
+  "gist": "We remember experiences by their most intense moment and how they ended, not by their total.",
+  "study": "People held a hand in very cold water for 60 seconds, and in another trial for 60 seconds plus 30 more seconds at a slightly warmer temperature. Most chose to repeat the longer trial.",
+  "cite": "Kahneman, Fredrickson, Schreiber & Redelmeier (1993)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "serial-position",
+  "name": "The Serial Position Effect",
+  "gist": "We remember the first and last items of a list best.",
+  "study": "When people recalled lists of words, recall was best for the first few and the last few words and worst for the middle.",
+  "cite": "Murdock (1962)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "spacing-effect",
+  "name": "The Spacing Effect",
+  "gist": "Spreading out learning works better than cramming.",
+  "study": "A review of hundreds of experiments found that spacing out study sessions leads to better long-term memory than massing them together.",
+  "cite": "Cepeda et al. (2006)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "testing-effect",
+  "name": "The Testing Effect",
+  "gist": "Testing yourself helps you remember more than rereading.",
+  "study": "Students who practiced recalling a text remembered more of it a week later than students who reread it several times, even though the rereaders felt more confident.",
+  "cite": "Roediger & Karpicke (2006)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "generation-effect",
+  "name": "The Generation Effect",
+  "gist": "Things we produce ourselves stick better than things we only read.",
+  "study": "People remembered words better when they had to complete them from a cue than when they simply read them.",
+  "cite": "Slamecka & Graf (1978)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "self-reference",
+  "name": "The Self-Reference Effect",
+  "gist": "Information connected to ourselves is easier to remember.",
+  "study": "Words judged by 'does this describe you?' were remembered better than words judged by their meaning or their sound.",
+  "cite": "Rogers, Kuiper & Kirker (1977)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "doorway-effect",
+  "name": "The Doorway Effect",
+  "gist": "Walking through a door can make you forget why you came.",
+  "study": "People forgot items more often after walking through a doorway than after walking the same distance within one room.",
+  "cite": "Radvansky, Krawietz & Tamplin (2011)",
+  "evidence": "mixed",
+  "note": "Some later studies could not reproduce it, especially in virtual environments."
+ },
+ {
+  "id": "tip-of-the-tongue",
+  "name": "The Tip-of-the-Tongue State",
+  "gist": "Sometimes we know that we know a word but can't retrieve it.",
+  "study": "People who couldn't recall a word they knew could often still name its first letter and number of syllables.",
+  "cite": "Brown & McNeill (1966)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "zeigarnik",
+  "name": "The Zeigarnik Effect",
+  "gist": "Unfinished tasks tend to stay on our minds.",
+  "study": "Zeigarnik reported that people recalled interrupted tasks better than finished ones. Later research found that simply making a concrete plan for an unfinished task reduces those intrusive thoughts.",
+  "cite": "Zeigarnik (1927); Masicampo & Baumeister (2011)",
+  "evidence": "mixed",
+  "note": "The original memory advantage has been hard to replicate consistently."
+ },
+ {
+  "id": "misinformation-effect",
+  "name": "The Misinformation Effect",
+  "gist": "The way a question is asked can change what we remember.",
+  "study": "Viewers of a car crash estimated higher speeds when asked how fast the cars 'smashed' into each other than when asked about cars that 'hit'. A week later, the 'smashed' group was more likely to falsely remember broken glass.",
+  "cite": "Loftus & Palmer (1974)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "illusory-truth",
+  "name": "The Illusory Truth Effect",
+  "gist": "Hearing something repeatedly makes it feel more true.",
+  "study": "People rated statements they had seen before as more likely to be true than new statements, even when they were false.",
+  "cite": "Hasher, Goldstein & Toppino (1977)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "rhyme-as-reason",
+  "name": "The Rhyme-as-Reason Effect",
+  "gist": "Statements that rhyme seem more accurate.",
+  "study": "People rated rhyming sayings such as 'Woes unite foes' as more accurate than non-rhyming versions with the same meaning.",
+  "cite": "McGlone & Tofighbakhsh (2000)",
+  "evidence": "moderate",
+  "note": ""
+ },
+ {
+  "id": "change-blindness",
+  "name": "Change Blindness",
+  "gist": "We miss surprisingly large changes right in front of us.",
+  "study": "A stranger asked people for directions. During a brief interruption, he was replaced by a different person. About half of the people did not notice.",
+  "cite": "Simons & Levin (1998)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "inattentional-blindness",
+  "name": "Inattentional Blindness",
+  "gist": "When we focus on one thing, we can miss something obvious.",
+  "study": "About half of viewers who counted basketball passes in a video failed to notice a person in a gorilla suit walking through the scene.",
+  "cite": "Simons & Chabris (1999)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "cocktail-party",
+  "name": "The Cocktail Party Effect",
+  "gist": "We can tune out a noisy room but still hear our own name.",
+  "study": "People listening to one message and ignoring another missed almost everything in the ignored one, but about a third noticed when their own name appeared in it.",
+  "cite": "Moray (1959)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "frequency-illusion",
+  "name": "The Frequency Illusion",
+  "gist": "After you notice something once, you suddenly see it everywhere.",
+  "study": "Linguist Arnold Zwicky named the pattern in 2005. It combines selective attention, noticing what is newly relevant, with confirmation bias, counting the hits and ignoring the misses.",
+  "cite": "Zwicky (2005)",
+  "evidence": "moderate",
+  "note": "This is a well-described pattern rather than the result of a single experiment."
+ },
+ {
+  "id": "reminiscence-bump",
+  "name": "The Reminiscence Bump",
+  "gist": "Older adults remember their teens and twenties more vividly than other periods.",
+  "study": "When older adults recalled personal memories, a disproportionate share came from roughly ages 10 to 30.",
+  "cite": "Rubin, Wetzler & Nebes (1986)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "rosy-retrospection",
+  "name": "Rosy Retrospection",
+  "gist": "We remember trips and events as better than they felt at the time.",
+  "study": "People on a European trip, a Thanksgiving vacation and a bike trip rated the experience more positively afterward than while it was happening.",
+  "cite": "Mitchell, Thompson, Peterson & Cronk (1997)",
+  "evidence": "moderate",
+  "note": ""
+ },
+ {
+  "id": "fading-affect",
+  "name": "The Fading Affect Bias",
+  "gist": "Bad memories lose their emotional sting faster than good ones.",
+  "study": "In diary studies, the emotional intensity of unpleasant memories faded faster over time than that of pleasant memories.",
+  "cite": "Walker, Skowronski & Thompson (2003)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "hindsight-bias",
+  "name": "Hindsight Bias",
+  "gist": "Once we know the outcome, we feel we knew it all along.",
+  "study": "People who were told how a historical event turned out rated that outcome as much more predictable than people who were not told.",
+  "cite": "Fischhoff (1975)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "confirmation-bias",
+  "name": "Confirmation Bias",
+  "gist": "We look for information that confirms what we already believe.",
+  "study": "In the '2-4-6' task, most people tested only number sequences that fit their own guess about the rule and rarely tried to disprove it.",
+  "cite": "Wason (1960)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "availability-heuristic",
+  "name": "The Availability Heuristic",
+  "gist": "We judge how common something is by how easily examples come to mind.",
+  "study": "People believed more English words start with 'K' than have 'K' as the third letter. The opposite is true, but first letters are easier to recall.",
+  "cite": "Tversky & Kahneman (1973)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "choice-blindness",
+  "name": "Choice Blindness",
+  "gist": "We can defend choices we never actually made.",
+  "study": "After picking the more attractive of two faces, people were secretly handed the other photo. Most did not notice the swap and explained why they had chosen it.",
+  "cite": "Johansson, Hall, Sikström & Olsson (2005)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "pareidolia",
+  "name": "Face Pareidolia",
+  "gist": "We see faces in clouds, sockets and toast.",
+  "study": "Brain scans showed that face-processing areas became active when people believed they saw a face in images that contained only random noise.",
+  "cite": "Liu et al. (2014)",
+  "evidence": "moderate",
+  "note": ""
+ },
+ {
+  "id": "negativity-bias",
+  "name": "The Negativity Bias",
+  "gist": "Bad experiences stick with us more than equally good ones.",
+  "study": "A large review found that bad events, feedback and impressions have stronger and longer-lasting effects than equally good ones across many areas of life.",
+  "cite": "Baumeister, Bratslavsky, Finkenauer & Vohs (2001)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "hedonic-adaptation",
+  "name": "Hedonic Adaptation",
+  "gist": "We get used to good and bad changes, and our mood drifts back to normal.",
+  "study": "Lottery winners interviewed some time after their win were not significantly happier than a comparison group and enjoyed everyday pleasures less.",
+  "cite": "Brickman, Coates & Janoff-Bulman (1978)",
+  "evidence": "moderate",
+  "note": "The study was small; later research shows we adapt to many but not all changes."
+ },
+ {
+  "id": "impact-bias",
+  "name": "The Impact Bias",
+  "gist": "We overestimate how strongly and how long future events will affect our feelings.",
+  "study": "Assistant professors predicted that being denied tenure would make them unhappy for years. A few years later, those who had been denied were about as happy as those who had received it.",
+  "cite": "Gilbert, Pinel, Wilson, Blumberg & Wheatley (1998)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "focusing-illusion",
+  "name": "The Focusing Illusion",
+  "gist": "Whatever we are thinking about seems more important to our happiness than it is.",
+  "study": "Students in the Midwest and in California both predicted that Californians are more satisfied with life because of the weather. Their actual life satisfaction was the same.",
+  "cite": "Schkade & Kahneman (1998)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "optimism-bias",
+  "name": "The Optimism Bias",
+  "gist": "We believe good things are more likely to happen to us than to others, and bad things less likely.",
+  "study": "Students rated themselves as more likely than their classmates to experience positive life events and less likely to experience negative ones.",
+  "cite": "Weinstein (1980)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "empathy-gap",
+  "name": "The Hot-Cold Empathy Gap",
+  "gist": "When we are calm, we underestimate how much hunger, tiredness or emotion will sway us later.",
+  "study": "People who had just exercised and were thirsty predicted that lost hikers would suffer more from thirst than people who had not exercised.",
+  "cite": "Van Boven & Loewenstein (2003)",
+  "evidence": "moderate",
+  "note": ""
+ },
+ {
+  "id": "mere-exposure",
+  "name": "The Mere Exposure Effect",
+  "gist": "We tend to like things more simply because they are familiar.",
+  "study": "People rated made-up words and unfamiliar characters more positively the more often they had seen them before.",
+  "cite": "Zajonc (1968)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "dunning-kruger",
+  "name": "The Dunning-Kruger Effect",
+  "gist": "People with low skill in an area often overestimate their ability.",
+  "study": "Students who scored lowest on tests of logic, grammar and humor estimated their performance far above their actual results.",
+  "cite": "Kruger & Dunning (1999)",
+  "evidence": "mixed",
+  "note": "Part of the pattern can be explained statistically; the robust finding is that almost everyone rates themselves above average."
+ }
+]
