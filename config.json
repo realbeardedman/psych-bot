@@ -7,9 +7,9 @@
   "graph_host": "graph.facebook.com",
   "graph_api_version": "v25.0",
   "gemini_models": [
+    "gemini-3.6-flash",
     "gemini-3.8-flash",
-    "gemini-flash-latest",
-    "gemini-3.6-flash"
+    "gemini-flash-latest"
   ],
   "text_model": "@cf/openai/gpt-oss-120b",
   "fallback_text_model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
