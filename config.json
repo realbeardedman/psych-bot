@@ -37,5 +37,123 @@
     1,
     4
   ],
-  "posts_per_week": 2
+  "posts_per_week": 2,
+  "seasons": [
+    {
+      "name": "New Year",
+      "start": "12-27",
+      "end": "01-15",
+      "effects": [
+        "fresh-start",
+        "planning-fallacy",
+        "endowed-progress",
+        "goal-gradient"
+      ]
+    },
+    {
+      "name": "Valentine's Day",
+      "start": "02-07",
+      "end": "02-14",
+      "effects": [
+        "misattribution-arousal",
+        "propinquity",
+        "closeness-questions",
+        "liking-gap",
+        "beautiful-mess"
+      ]
+    },
+    {
+      "name": "April Fools' Day",
+      "start": "03-27",
+      "end": "04-01",
+      "effects": [
+        "illusory-truth",
+        "barnum-effect",
+        "confirmation-bias"
+      ]
+    },
+    {
+      "name": "Tax season",
+      "start": "04-05",
+      "end": "04-15",
+      "effects": [
+        "present-bias",
+        "ostrich-effect",
+        "loss-aversion"
+      ]
+    },
+    {
+      "name": "Summer vacation",
+      "start": "07-01",
+      "end": "08-20",
+      "effects": [
+        "vacation-anticipation",
+        "rosy-retrospection",
+        "peak-end-rule"
+      ]
+    },
+    {
+      "name": "Back to school",
+      "start": "08-21",
+      "end": "09-15",
+      "effects": [
+        "spacing-effect",
+        "testing-effect",
+        "generation-effect",
+        "serial-position"
+      ]
+    },
+    {
+      "name": "Halloween",
+      "start": "10-20",
+      "end": "10-31",
+      "effects": [
+        "deindividuation",
+        "pareidolia",
+        "negativity-bias"
+      ]
+    },
+    {
+      "name": "Black Friday",
+      "start": "11-20",
+      "end": "11-30",
+      "effects": [
+        "anchoring",
+        "decoy-effect",
+        "scarcity",
+        "endowment-effect"
+      ]
+    },
+    {
+      "name": "Thanksgiving",
+      "start": "11-20",
+      "end": "11-27",
+      "effects": [
+        "gratitude-underestimation"
+      ]
+    },
+    {
+      "name": "Christmas",
+      "start": "12-01",
+      "end": "12-26",
+      "effects": [
+        "gift-explicitness",
+        "gift-price",
+        "christmas-cards",
+        "gift-deadweight",
+        "experiential-gifts",
+        "anticipation"
+      ]
+    }
+  ],
+  "news": {
+    "weekday": 4,
+    "feeds": [
+      "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-US&gl=US&ceid=US:en",
+      "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
+      "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=en-US&gl=US&ceid=US:en",
+      "https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=en-US&gl=US&ceid=US:en"
+    ],
+    "per_feed": 6
+  }
 }

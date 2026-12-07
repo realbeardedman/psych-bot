@@ -402,8 +402,7 @@
   "study": "Gym visits and online searches for 'diet' rose after temporal landmarks like the start of a week, a month, a new year or a birthday.",
   "cite": "Dai, Milkman & Riis (2014)",
   "evidence": "strong",
-  "note": "",
-  "season": "newyear"
+  "note": ""
  },
  {
   "id": "mere-urgency",
@@ -732,61 +731,111 @@
  {
   "id": "gift-explicitness",
   "name": "The Gift Wish-List Paradox",
-  "season": "christmas",
   "evidence": "moderate",
   "gist": "Givers think surprise gifts feel more thoughtful, but recipients usually prefer what they asked for.",
   "study": "Givers expected unrequested gifts to be seen as more thoughtful and considerate. Recipients, however, appreciated gifts from their own wish list more.",
   "cite": "Gino & Flynn (2011)",
-  "note": ""
+  "note": "",
+  "seasonal_only": true
  },
  {
   "id": "gift-price",
   "name": "The Gift Price Illusion",
-  "season": "christmas",
   "evidence": "moderate",
   "gist": "We think pricier gifts are more appreciated; recipients barely factor in the price.",
   "study": "Gift givers expected more expensive gifts to be more appreciated. Recipients' appreciation was not linked to how much the gift cost.",
   "cite": "Flynn & Adams (2009)",
-  "note": ""
+  "note": "",
+  "seasonal_only": true
  },
  {
   "id": "christmas-cards",
   "name": "Reciprocity at Christmas",
-  "season": "christmas",
   "evidence": "moderate",
   "gist": "We feel obliged to return a greeting, even to a complete stranger.",
   "study": "A sociologist mailed Christmas cards to hundreds of total strangers. About one in five sent a card back, many with personal notes, without asking who he was.",
   "cite": "Kunz & Woolcott (1976)",
-  "note": ""
+  "note": "",
+  "seasonal_only": true
  },
  {
   "id": "gift-deadweight",
   "name": "The Deadweight Loss of Christmas",
-  "season": "christmas",
   "evidence": "moderate",
   "gist": "Gifts are often worth less to the recipient than they cost the giver.",
   "study": "Students valued the gifts they received at noticeably less than what the givers had paid, by an estimated tenth to a third.",
   "cite": "Waldfogel (1993)",
-  "note": "Later studies found the gap varies a lot; cash and requested gifts lose the least."
+  "note": "Later studies found the gap varies a lot; cash and requested gifts lose the least.",
+  "seasonal_only": true
  },
  {
   "id": "experiential-gifts",
   "name": "The Experience Gift Effect",
-  "season": "christmas",
   "evidence": "moderate",
   "gist": "Gifting an experience brings people closer than gifting an object.",
   "study": "Across several studies, recipients of experiential gifts, like concert tickets or a cooking class, felt more connected to the giver than recipients of material gifts, whether or not they shared the experience.",
   "cite": "Chan & Mogilner (2017)",
-  "note": ""
+  "note": "",
+  "seasonal_only": true
  },
  {
   "id": "anticipation",
   "name": "The Joy of Anticipation",
-  "season": "christmas",
   "evidence": "moderate",
   "gist": "Looking forward to something often feels better than looking back on it.",
   "study": "People felt stronger emotions when they imagined upcoming events, such as holidays, than when they remembered the same kind of events afterward.",
   "cite": "Van Boven & Ashworth (2007)",
-  "note": ""
+  "note": "",
+  "seasonal_only": true
+ },
+ {
+  "id": "misattribution-arousal",
+  "name": "Misattribution of Arousal",
+  "evidence": "moderate",
+  "gist": "We can mistake a racing heart from excitement or fear for attraction.",
+  "study": "Men who met a woman on a high, wobbly suspension bridge were more likely to call her afterwards than men who met her on a low, stable bridge.",
+  "cite": "Dutton & Aron (1974)",
+  "note": "A small classic study; later research supports the idea with mixed strength.",
+  "seasonal_only": true
+ },
+ {
+  "id": "propinquity",
+  "name": "The Propinquity Effect",
+  "evidence": "strong",
+  "gist": "We tend to befriend and fall for the people we simply see most often.",
+  "study": "In student housing, residents were far more likely to become friends with their next-door neighbors than with people living a few doors further away.",
+  "cite": "Festinger, Schachter & Back (1950)",
+  "note": "",
+  "seasonal_only": true
+ },
+ {
+  "id": "closeness-questions",
+  "name": "The 36 Questions Effect",
+  "evidence": "strong",
+  "gist": "Gradually sharing personal answers can make strangers feel close surprisingly fast.",
+  "study": "Pairs of strangers who took turns answering increasingly personal questions for about 45 minutes felt much closer afterwards than pairs who made small talk.",
+  "cite": "Aron et al. (1997)",
+  "note": "",
+  "seasonal_only": true
+ },
+ {
+  "id": "deindividuation",
+  "name": "Deindividuation",
+  "evidence": "strong",
+  "gist": "When we feel anonymous in a group, we follow the rules less.",
+  "study": "On Halloween, trick-or-treaters told to take only one candy took extra far more often when they came in groups and nobody had asked their names.",
+  "cite": "Diener, Fraser, Beaman & Kelem (1976)",
+  "note": "",
+  "seasonal_only": true
+ },
+ {
+  "id": "vacation-anticipation",
+  "name": "The Vacation Happiness Curve",
+  "evidence": "moderate",
+  "gist": "Most of the happiness from a vacation comes before it starts.",
+  "study": "People about to go on vacation were happier than non-vacationers in the weeks before the trip. After returning, their happiness was quickly back to the same level as everyone else's.",
+  "cite": "Nawijn, Marchand, Veenhoven & Vingerhoets (2010)",
+  "note": "",
+  "seasonal_only": true
  }
 ]

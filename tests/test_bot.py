@@ -43,25 +43,73 @@ class EffectsTests(unittest.TestCase):
                 self.assertTrue(e["note"], f"{e['id']}: mixed evidence needs a caveat")
 
     def test_rotation_uses_unused_effects_first(self):
-        first = bot.next_effect([], dt.date(2026, 7, 1))
+        first = bot.next_effect([], dt.date(2026, 6, 1))
         self.assertEqual(first["id"], bot.EFFECTS[0]["id"])
         state = [{"effect": e["id"]} for e in bot.EFFECTS[:5]]
-        self.assertEqual(bot.next_effect(state, dt.date(2026, 7, 1))["id"], bot.EFFECTS[5]["id"])
+        self.assertEqual(bot.next_effect(state, dt.date(2026, 6, 1))["id"], bot.EFFECTS[5]["id"])
         all_used = [{"effect": e["id"]} for e in bot.EFFECTS]
-        self.assertEqual(bot.next_effect(all_used, dt.date(2026, 7, 1))["id"], bot.EFFECTS[0]["id"])   # oldest again
+        self.assertEqual(bot.next_effect(all_used, dt.date(2026, 6, 1))["id"], bot.EFFECTS[0]["id"])   # oldest again
 
 
 class SeasonTests(unittest.TestCase):
+    def test_every_calendar_effect_exists(self):
+        ids = {e["id"] for e in bot.EFFECTS}
+        for s in bot.CFG["seasons"]:
+            for eid in s["effects"]:
+                self.assertIn(eid, ids, f"{s['name']}: {eid}")
+        for e in bot.EFFECTS:
+            if e.get("seasonal_only"):
+                self.assertTrue(any(e["id"] in s["effects"] for s in bot.CFG["seasons"]), e["id"])
+
     def test_christmas_effects_first_in_december(self):
         day = dt.date(2026, 12, 8)
         e = bot.next_effect([], day)
-        self.assertEqual(e.get("season"), "christmas")
-        used = [{"effect": x["id"]} for x in bot.EFFECTS if x.get("season") == "christmas"]
-        self.assertNotEqual(bot.next_effect(used, day).get("season"), "christmas")
+        self.assertEqual(e["season"], "Christmas")
+        used = [{"effect": x} for s in bot.CFG["seasons"] if s["name"] == "Christmas" for x in s["effects"]]
+        self.assertFalse(bot.next_effect(used, day).get("season"))
 
-    def test_no_seasonal_effects_in_summer(self):
-        self.assertFalse(bot.next_effect([], dt.date(2026, 7, 1)).get("season"))
+    def test_new_year_crosses_year_end_and_halloween(self):
         self.assertEqual(bot.next_effect([], dt.date(2027, 1, 3))["id"], "fresh-start")
+        self.assertEqual(bot.next_effect([], dt.date(2026, 12, 30))["id"], "fresh-start")
+        self.assertEqual(bot.next_effect([], dt.date(2026, 10, 25))["id"], "deindividuation")
+
+    def test_seasonal_only_never_outside_season(self):
+        state = []
+        for _ in range(len(bot.EFFECTS)):
+            e = bot.next_effect(state, dt.date(2026, 6, 1))
+            self.assertFalse(e.get("seasonal_only"), e["id"])
+            state.append({"effect": e["id"]})
+
+
+class NewsTests(unittest.TestCase):
+    def test_only_on_news_day(self):
+        with mock.patch.object(bot, "fetch_news") as fetch:
+            self.assertIsNone(bot.news_angle([], dt.date(2026, 12, 8)))      # Tuesday
+            fetch.assert_not_called()
+
+    def test_picks_effect_and_headline(self):
+        news = [{"title": "Stores hide the price of the new console", "source": "Verge", "link": "x"}]
+        with mock.patch.object(bot, "fetch_news", return_value=news), \
+             mock.patch.object(bot, "llm", return_value={"headline": 1, "effect": "anchoring", "angle": "a"}):
+            e = bot.news_angle([], dt.date(2026, 12, 11))                   # Friday
+        self.assertEqual(e["id"], "anchoring")
+        self.assertEqual(e["news"]["source"], "Verge")
+        self.assertIn("Current news", bot.material(e))
+
+    def test_no_good_fit(self):
+        with mock.patch.object(bot, "fetch_news", return_value=[{"title": "t", "source": "s", "link": ""}]), \
+             mock.patch.object(bot, "llm", return_value={"headline": 0}):
+            self.assertIsNone(bot.news_angle([], dt.date(2026, 12, 11)))
+
+    def test_sensitive_headlines_are_filtered(self):
+        for t in ["Singer dies at 80", "Election results are in", "Shooting at mall", "Layoffs hit tech"]:
+            self.assertTrue(bot.NEWS_BLOCK.search(t), t)
+        self.assertFalse(bot.NEWS_BLOCK.search("New phone sells out in minutes"))
+
+    def test_news_numbers_allowed(self):
+        e = dict(next(x for x in bot.EFFECTS if x["id"] == "scarcity"),
+                 news={"title": "Sneaker drop sells out in 90 seconds", "source": "s"})
+        self.assertEqual(bot.invented_numbers("It sold out in 90 seconds.", e), [])
 
 
 class AccuracyTests(unittest.TestCase):
