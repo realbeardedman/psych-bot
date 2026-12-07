@@ -277,13 +277,33 @@ def valid(final, e, need):
     return ""
 
 
-def next_effect(state):
+SEASONS = {"christmas": ((12, 1), (12, 26)), "newyear": ((12, 27), (1, 10))}
+
+
+def in_season(season, day):
+    (m1, d1), (m2, d2) = SEASONS[season]
+    start, end, now = m1 * 100 + d1, m2 * 100 + d2, day.month * 100 + day.day
+    return start <= now <= end if start <= end else (now >= start or now <= end)
+
+
+def next_effect(state, day=None):
+    """Seasonal effects first while in season (if not used yet); otherwise the effect used longest ago."""
+    day = day or dt.datetime.now(TZ).date()
+    used = {p.get("effect") for p in state}
+    seasonal = [e for e in EFFECTS if e.get("season") and in_season(e["season"], day) and e["id"] not in used]
+    if seasonal:
+        return seasonal[0]
+    return _next_regular(state)
+
+
+def _next_regular(state):
     """The effect used longest ago (or never), in the fixed order of effects.json."""
     last_used = {}
     for i, p in enumerate(state):
         if p.get("effect"):
             last_used[p["effect"]] = i
-    return min(EFFECTS, key=lambda e: (last_used.get(e["id"], -1), EFFECTS.index(e)))
+    pool = [e for e in EFFECTS if not e.get("season")] or EFFECTS
+    return min(pool, key=lambda e: (last_used.get(e["id"], -1), EFFECTS.index(e)))
 
 
 def write_post(e):

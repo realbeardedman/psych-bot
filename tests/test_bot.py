@@ -43,12 +43,25 @@ class EffectsTests(unittest.TestCase):
                 self.assertTrue(e["note"], f"{e['id']}: mixed evidence needs a caveat")
 
     def test_rotation_uses_unused_effects_first(self):
-        first = bot.next_effect([])
+        first = bot.next_effect([], dt.date(2026, 7, 1))
         self.assertEqual(first["id"], bot.EFFECTS[0]["id"])
         state = [{"effect": e["id"]} for e in bot.EFFECTS[:5]]
-        self.assertEqual(bot.next_effect(state)["id"], bot.EFFECTS[5]["id"])
+        self.assertEqual(bot.next_effect(state, dt.date(2026, 7, 1))["id"], bot.EFFECTS[5]["id"])
         all_used = [{"effect": e["id"]} for e in bot.EFFECTS]
-        self.assertEqual(bot.next_effect(all_used)["id"], bot.EFFECTS[0]["id"])   # oldest again
+        self.assertEqual(bot.next_effect(all_used, dt.date(2026, 7, 1))["id"], bot.EFFECTS[0]["id"])   # oldest again
+
+
+class SeasonTests(unittest.TestCase):
+    def test_christmas_effects_first_in_december(self):
+        day = dt.date(2026, 12, 8)
+        e = bot.next_effect([], day)
+        self.assertEqual(e.get("season"), "christmas")
+        used = [{"effect": x["id"]} for x in bot.EFFECTS if x.get("season") == "christmas"]
+        self.assertNotEqual(bot.next_effect(used, day).get("season"), "christmas")
+
+    def test_no_seasonal_effects_in_summer(self):
+        self.assertFalse(bot.next_effect([], dt.date(2026, 7, 1)).get("season"))
+        self.assertEqual(bot.next_effect([], dt.date(2027, 1, 3))["id"], "fresh-start")
 
 
 class AccuracyTests(unittest.TestCase):
