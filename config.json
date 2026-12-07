@@ -1,19 +1,29 @@
 {
-  "brand": "Human, Explained",
-  "handle": "@human.explained",
-  "publish_repo": "",
+  "brand": "Why We Do That",
+  "handle": "@whywedothat",
+  "publish_repo": "realbeardedman/psych-bot",
   "language": "en",
   "timezone": "Europe/Berlin",
   "graph_host": "graph.facebook.com",
   "graph_api_version": "v25.0",
-  "gemini_models": ["gemini-3.8-flash", "gemini-flash-latest", "gemini-3.6-flash"],
+  "gemini_models": [
+    "gemini-3.8-flash",
+    "gemini-flash-latest",
+    "gemini-3.6-flash"
+  ],
   "text_model": "@cf/openai/gpt-oss-120b",
   "fallback_text_model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
   "image_model": "@cf/black-forest-labs/flux-1-schnell",
   "image_style": "warm editorial illustration, gouache texture, soft grain, muted sage, cream and coral palette, simple expressive shapes, gentle light, modern picture-book style",
   "min_score": 8,
   "fallback_min_score": 9,
-  "hashtags": ["#psychology", "#psychologyfacts", "#cognitivebias", "#mindset", "#selfimprovement"],
+  "hashtags": [
+    "#psychology",
+    "#psychologyfacts",
+    "#cognitivebias",
+    "#mindset",
+    "#selfimprovement"
+  ],
   "design": {
     "background": "#E9EEE6",
     "ink": "#1E2B2A",
@@ -21,5 +31,12 @@
     "accent": "#E0654C",
     "card": "#F7F8F4",
     "line": "#C9D3C8"
-  }
+  },
+  "posting_mode": "weekly",
+  "post_days": [
+    0,
+    2,
+    4
+  ],
+  "posts_per_week": 3
 }
