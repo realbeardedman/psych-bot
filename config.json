@@ -34,9 +34,8 @@
   },
   "posting_mode": "weekly",
   "post_days": [
-    0,
-    2,
+    1,
     4
   ],
-  "posts_per_week": 3
+  "posts_per_week": 2
 }

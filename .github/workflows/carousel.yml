@@ -2,8 +2,8 @@ name: Brain Receipts
 
 on:
   schedule:
-    - cron: "17 16 * * *"     # daily attempt 16:17 Berlin = 10:17 New York; schedule_plan.py allows 3 posts a week
-                              # (Mon/Wed/Fri, catch-up next day, never two days in a row)
+    - cron: "17 16 * * *"     # daily attempt 16:17 Berlin = 10:17 New York; schedule_plan.py allows 2 posts a week
+                              # (Tue/Fri, catch-up next day, never two days in a row)
       timezone: Europe/Berlin
   workflow_dispatch:
     inputs:
