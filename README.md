@@ -1,4 +1,4 @@
-# Why We Do That (@whywedothat)
+# Brain Receipts (@brain.receipts)
 
 Everyday psychology on Instagram: three carousels a week (Mon/Wed/Fri, catch-up the next day), each about one well-documented psychological effect.
 

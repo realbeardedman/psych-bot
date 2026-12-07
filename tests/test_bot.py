@@ -114,7 +114,7 @@ class PublishSafetyTests(unittest.TestCase):
         resp = mock.Mock(status_code=200, json=lambda: {"username": "other.account"})
         with mock.patch.dict(bot.CFG, {"publish_repo": "a/b"}), \
              mock.patch.dict(os.environ, {"GITHUB_REPOSITORY": "a/b", "IG_USER_ID": "1", "IG_ACCESS_TOKEN": "t",
-                                          "IG_EXPECTED_USERNAME": "human.explained"}), \
+                                          "IG_EXPECTED_USERNAME": "brain.receipts"}), \
              mock.patch.object(bot.requests, "get", return_value=resp):
             with self.assertRaises(SystemExit):
                 bot.publish_guard()
