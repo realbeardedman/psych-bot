@@ -1,1 +1,13 @@
-[]
+[
+ {
+  "date": "2026-12-08-0424",
+  "effect": "gift-explicitness",
+  "name": "The Gift Wish-List Paradox",
+  "cite": "Gino & Flynn (2011)",
+  "hook": "Do you secretly dislike getting surprise holiday gifts from people?",
+  "score": 9,
+  "fallback": false,
+  "status": "reserved",
+  "posted": "2026-12-08T04:25+00:00"
+ }
+]
