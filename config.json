@@ -156,5 +156,6 @@
       "https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=en-US&gl=US&ceid=US:en"
     ],
     "per_feed": 6
-  }
+  },
+  "require_image": true
 }
