@@ -14,7 +14,7 @@
   "text_model": "@cf/openai/gpt-oss-120b",
   "fallback_text_model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
   "image_model": "@cf/black-forest-labs/flux-1-schnell",
-  "image_style": "warm editorial illustration, gouache texture, soft grain, muted sage, cream and coral palette, simple expressive shapes, gentle light, modern picture-book style",
+  "image_style": "cinematic editorial photograph, candid moment, expressive face, natural skin texture, shallow depth of field, 35mm, warm low-key light, dark moody background, rich contrast, photorealistic",
   "min_score": 8,
   "fallback_min_score": 9,
   "hashtags": [
@@ -30,7 +30,8 @@
     "muted": "#5C6B65",
     "accent": "#E0654C",
     "card": "#F7F8F4",
-    "line": "#C9D3C8"
+    "line": "#C9D3C8",
+    "cover_background": "#0E1111"
   },
   "posting_mode": "weekly",
   "post_days": [

@@ -224,3 +224,18 @@ class FallbackTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CoverTest(unittest.TestCase):
+    def test_payoff_is_last_third(self):
+        self.assertEqual(bot.cover_split(["A"]), 1)
+        self.assertEqual(bot.cover_split(["A", "B"]), 1)
+        self.assertEqual(bot.cover_split(["A", "B", "C"]), 2)
+        self.assertEqual(bot.cover_split(["A", "B", "C", "D", "E", "F"]), 4)
+
+    def test_cover_renders_with_and_without_photo(self):
+        art = bot.Image.new("RGB", (1024, 1024), (90, 70, 60))
+        for a in (art, None):
+            img = bot.slide_cover({"hook": "Why you're sure everyone noticed your bad hair day"}, a, 7)
+            self.assertEqual(img.size, (bot.W, bot.H))
+
