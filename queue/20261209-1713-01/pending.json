@@ -1,0 +1,38 @@
+{
+ "effect": "gift-price",
+ "name": "The Gift Price Illusion",
+ "gist": "We think pricier gifts are more appreciated; recipients barely factor in the price.",
+ "study": "Gift givers expected more expensive gifts to be more appreciated. Recipients' appreciation was not linked to how much the gift cost.",
+ "cite": "Flynn & Adams (2009)",
+ "evidence": "moderate",
+ "note": "",
+ "hook": "The secret reason expensive Christmas presents rarely bring extra joy",
+ "scenario": "You spend weeks saving up for a lavish holiday gift, expecting a glowing reaction. But when they open it, their joy is the exact same as when they unwrap a simple, thoughtful pair of cozy socks.",
+ "mechanism": "As givers, we often measure a gift's value by how much effort or money we put into it. But receivers tend to focus on how useful or thoughtful the item feels, paying far less attention to the price tag.",
+ "tips": [
+  "Focus on thoughtful, personal details rather than checking the expensive price tag",
+  "Set a strict spending limit this holiday season to avoid unnecessary financial stress",
+  "Remember that useful everyday presents often bring more real joy than luxury splurges"
+ ],
+ "question": "What is the best low-cost holiday gift you have ever received?",
+ "send_to": "someone who always stresses about holiday gift shopping",
+ "teaser": "You do not need to spend a fortune to give great gifts.",
+ "image_prompt": "A woman in a cozy knit sweater sits beside a softly glowing Christmas tree, looking thoughtfully at a small, simply wrapped paper gift with a gentle, warm smile.",
+ "score": 9,
+ "reason": "The draft fits the holiday season context perfectly, avoids adding fabricated stats or numbers, and correctly explains the Gift Price Illusion in a clear, highly shareable way.",
+ "fallback": false,
+ "season": "Christmas",
+ "news": null,
+ "caption": "You do not need to spend a fortune to give great gifts.\n\nThe Gift Price Illusion: We think pricier gifts are more appreciated; recipients barely factor in the price.\n\nSource: Flynn & Adams (2009)\n\nWhat is the best low-cost holiday gift you have ever received?\n📩 Send this to someone who always stresses about holiday gift shopping.\n\nSave it for the next time it happens to you.\n\nImage: AI-generated.\n\n#psychology #psychologyfacts #cognitivebias #mindset #selfimprovement",
+ "date": "2026-12-09-1714",
+ "illustrated": true,
+ "slides": [
+  "queue/20261209-1713-01/slide-01.jpg",
+  "queue/20261209-1713-01/slide-02.jpg",
+  "queue/20261209-1713-01/slide-03.jpg",
+  "queue/20261209-1713-01/slide-04.jpg",
+  "queue/20261209-1713-01/slide-05.jpg",
+  "queue/20261209-1713-01/slide-06.jpg",
+  "queue/20261209-1713-01/slide-07.jpg"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "effect": "gift-deadweight",
+ "name": "The Deadweight Loss of Christmas",
+ "gist": "Gifts are often worth less to the recipient than they cost the giver.",
+ "study": "Students valued the gifts they received at noticeably less than what the givers had paid, by an estimated tenth to a third.",
+ "cite": "Waldfogel (1993)",
+ "evidence": "moderate",
+ "note": "Later studies found the gap varies a lot; cash and requested gifts lose the least.",
+ "hook": "Why that holiday gift feels less special than its price tag",
+ "scenario": "You unwrap an expensive sweater from a relative, but it is not your style. You smile and say thank you, knowing you would never spend your own money on it. Now it just sits in your closet.",
+ "mechanism": "When people buy gifts, they guess your preferences. Because they rarely know your exact tastes, the item often carries less value to you than its cost. Requested gifts and cash avoid this mismatch.",
+ "tips": [
+  "Ask for a wish list to ensure your gift matches what they actually want.",
+  "Give cash or gift cards when you are unsure of someone's personal taste.",
+  "Share your specific preferences early to help loved ones choose better presents."
+ ],
+ "question": "What is the best gift you received that you actually asked for?",
+ "send_to": "someone currently doing their holiday gift shopping",
+ "teaser": "Ever wonder why some holiday gifts end up sitting unused?",
+ "image_prompt": "A young adult woman sitting on a cozy living room couch beside a softly lit holiday tree, holding an unwrapped brightly patterned sweater while wearing a polite but slightly amused smile.",
+ "score": 8,
+ "reason": "The post is accurate to the material, perfectly timed for the holiday season, and follows all strict length limits.",
+ "fallback": false,
+ "season": "Christmas",
+ "news": null,
+ "caption": "Ever wonder why some holiday gifts end up sitting unused?\n\nThe Deadweight Loss of Christmas: Gifts are often worth less to the recipient than they cost the giver.\n\nSource: Waldfogel (1993)\nWorth knowing: Later studies found the gap varies a lot; cash and requested gifts lose the least.\n\nWhat is the best gift you received that you actually asked for?\n📩 Send this to someone currently doing their holiday gift shopping.\n\nSave it for the next time it happens to you.\n\nImage: AI-generated.\n\n#psychology #psychologyfacts #cognitivebias #mindset #selfimprovement",
+ "date": "2026-12-09-1715",
+ "illustrated": true,
+ "slides": [
+  "queue/20261209-1714-03/slide-01.jpg",
+  "queue/20261209-1714-03/slide-02.jpg",
+  "queue/20261209-1714-03/slide-03.jpg",
+  "queue/20261209-1714-03/slide-04.jpg",
+  "queue/20261209-1714-03/slide-05.jpg",
+  "queue/20261209-1714-03/slide-06.jpg",
+  "queue/20261209-1714-03/slide-07.jpg"
+ ]
+}
