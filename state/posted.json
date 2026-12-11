@@ -9,5 +9,16 @@
   "fallback": false,
   "status": "reserved",
   "posted": "2026-12-08T04:25+00:00"
+ },
+ {
+  "date": "2026-12-11-0738",
+  "effect": "gift-price",
+  "name": "The Gift Price Illusion",
+  "cite": "Flynn & Adams (2009)",
+  "hook": "Why you stress over spending more on holiday gifts",
+  "score": 9,
+  "fallback": false,
+  "status": "reserved",
+  "posted": "2026-12-11T07:38+00:00"
  }
 ]
