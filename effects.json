@@ -15,7 +15,8 @@
   "study": "People who gave a short speech or told a lie believed observers could clearly see their nervousness or deception. The observers noticed much less than the speakers expected.",
   "cite": "Gilovich, Savitsky & Medvec (1998)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "work"
  },
  {
   "id": "liking-gap",
@@ -24,7 +25,8 @@
   "study": "Strangers who chatted for a few minutes consistently believed their partner liked them less than the partner actually did. The gap appeared in labs, in a workshop and among new college roommates.",
   "cite": "Boothby, Cooney, Sandstrom & Clark (2018)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "work"
  },
  {
   "id": "beautiful-mess",
@@ -42,7 +44,8 @@
   "study": "Listeners heard a recording of a highly skilled quiz contestant. When he spilled coffee on himself at the end, they rated him as more likable. The same blunder made an average contestant less likable.",
   "cite": "Aronson, Willerman & Floyd (1966)",
   "evidence": "moderate",
-  "note": ""
+  "note": "",
+  "theme": "work"
  },
  {
   "id": "ben-franklin-effect",
@@ -60,7 +63,8 @@
   "study": "Students watched the same lecturer act either warm or cold. When he was warm, they rated his appearance, mannerisms and accent as more appealing, and they did not realize his warmth had influenced them.",
   "cite": "Nisbett & Wilson (1977)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "work"
  },
  {
   "id": "fundamental-attribution-error",
@@ -69,7 +73,8 @@
   "study": "Readers judged essay writers' true opinions from their essays, even after being told the writers had been assigned which side to argue.",
   "cite": "Jones & Harris (1967)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "work"
  },
  {
   "id": "false-consensus",
@@ -78,7 +83,8 @@
   "study": "Students were asked to walk around campus wearing a large sign reading 'Eat at Joe's'. Whether they agreed or refused, most believed the majority of others would make the same choice they did.",
   "cite": "Ross, Greene & House (1977)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "work"
  },
  {
   "id": "curse-of-knowledge",
@@ -87,7 +93,8 @@
   "study": "People tapped out the rhythm of well-known songs on a table. They expected listeners to recognize about half of them. Listeners identified only about 3 of 120.",
   "cite": "Newton (1990)",
   "evidence": "moderate",
-  "note": "This finding comes from a doctoral dissertation; the broader effect is well documented."
+  "note": "This finding comes from a doctoral dissertation; the broader effect is well documented.",
+  "theme": "work"
  },
  {
   "id": "better-than-average",
@@ -96,7 +103,8 @@
   "study": "In a survey of drivers, about 88% of American students rated themselves as safer than the median driver, which is mathematically impossible.",
   "cite": "Svenson (1981)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "work"
  },
  {
   "id": "bias-blind-spot",
@@ -105,7 +113,8 @@
   "study": "People rated themselves as less susceptible than the average person to a whole list of common thinking biases.",
   "cite": "Pronin, Lin & Ross (2002)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "work"
  },
  {
   "id": "self-serving-bias",
@@ -114,7 +123,8 @@
   "study": "A meta-analysis of 266 studies found this pattern across many ages and cultures.",
   "cite": "Mezulis, Abramson, Hyde & Hankin (2004)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "work"
  },
  {
   "id": "barnum-effect",
@@ -132,7 +142,8 @@
   "study": "Psychologists described the pattern after working with over 150 high-achieving women who attributed their success to luck or to others overestimating them.",
   "cite": "Clance & Imes (1978)",
   "evidence": "moderate",
-  "note": "Later research shows that people of all genders experience it."
+  "note": "Later research shows that people of all genders experience it.",
+  "theme": "work"
  },
  {
   "id": "cheerleader-effect",
@@ -159,7 +170,8 @@
   "study": "In a line-length task with an obvious answer, actors in the room gave the same wrong answer. Participants went along with them on about a third of the trials, and about three quarters conformed at least once.",
   "cite": "Asch (1956)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "work"
  },
  {
   "id": "bystander-effect",
@@ -177,7 +189,8 @@
   "study": "People asked to clap and shout as loudly as possible produced less noise per person in groups than alone, even when they only believed others were joining in.",
   "cite": "Latané, Williams & Harkins (1979)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "work"
  },
  {
   "id": "reciprocity",
@@ -186,7 +199,8 @@
   "study": "Participants who received an unexpected soda from another 'participant' (actually a researcher) later bought about twice as many raffle tickets from him as those who got nothing.",
   "cite": "Regan (1971)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "shopping"
  },
  {
   "id": "foot-in-the-door",
@@ -195,7 +209,8 @@
   "study": "Homeowners who had first agreed to a small request were far more likely to later accept a large, unattractive 'Drive Carefully' sign on their lawn (76% versus about 17%).",
   "cite": "Freedman & Fraser (1966)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "shopping"
  },
  {
   "id": "door-in-the-face",
@@ -204,7 +219,8 @@
   "study": "Students first asked to volunteer two hours a week for two years all refused. They were then much more likely to agree to a one-afternoon task than students asked only the small favor (50% versus about 17%).",
   "cite": "Cialdini et al. (1975)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "shopping"
  },
  {
   "id": "cognitive-dissonance",
@@ -222,7 +238,8 @@
   "study": "After a ban on phosphate laundry detergents in Miami, residents rated the banned detergents as more effective than people in a city without the ban.",
   "cite": "Mazis, Settle & Leslie (1973)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "shopping"
  },
  {
   "id": "scarcity",
@@ -231,7 +248,8 @@
   "study": "People rated identical cookies as more desirable when there were only two in the jar than when there were ten.",
   "cite": "Worchel, Lee & Adewole (1975)",
   "evidence": "moderate",
-  "note": ""
+  "note": "",
+  "theme": "shopping"
  },
  {
   "id": "overjustification",
@@ -240,7 +258,8 @@
   "study": "Preschoolers who expected a certificate for drawing later spent less free time drawing than children who had drawn without expecting a reward.",
   "cite": "Lepper, Greene & Nisbett (1973)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "work"
  },
  {
   "id": "talking-to-strangers",
@@ -267,7 +286,8 @@
   "study": "Participants watched a wheel of fortune stop at 10 or 65 and then estimated the share of African countries in the United Nations. Those who saw 65 gave much higher estimates (median 45% versus 25%).",
   "cite": "Tversky & Kahneman (1974)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "shopping"
  },
  {
   "id": "framing-effect",
@@ -276,7 +296,8 @@
   "study": "Most people chose a disease program described as '200 of 600 people will be saved'. Most rejected the identical program described as '400 of 600 people will die'.",
   "cite": "Tversky & Kahneman (1981)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "shopping"
  },
  {
   "id": "loss-aversion",
@@ -285,7 +306,8 @@
   "study": "Research on prospect theory found that people typically need a possible gain roughly twice as large as a possible loss before they accept a 50/50 bet.",
   "cite": "Kahneman & Tversky (1979); Tversky & Kahneman (1992)",
   "evidence": "moderate",
-  "note": "The exact size of the effect is still debated."
+  "note": "The exact size of the effect is still debated.",
+  "theme": "shopping"
  },
  {
   "id": "endowment-effect",
@@ -294,7 +316,8 @@
   "study": "Students given a coffee mug asked roughly twice as much to sell it as other students were willing to pay for the same mug.",
   "cite": "Kahneman, Knetsch & Thaler (1990)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "shopping"
  },
  {
   "id": "sunk-cost",
@@ -303,7 +326,8 @@
   "study": "Theater-goers who had paid full price for a season ticket attended more plays in the following months than those who had randomly received a discount.",
   "cite": "Arkes & Blumer (1985)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "shopping"
  },
  {
   "id": "decoy-effect",
@@ -312,7 +336,8 @@
   "study": "Adding a third option that was inferior to one choice but not the other increased the share of people picking the option it made look good.",
   "cite": "Huber, Payne & Puto (1982)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "shopping"
  },
  {
   "id": "choice-overload",
@@ -321,7 +346,8 @@
   "study": "In a supermarket, a tasting stand with 24 jams attracted more visitors, but only about 3% bought one. With 6 jams, about 30% bought one.",
   "cite": "Iyengar & Lepper (2000)",
   "evidence": "mixed",
-  "note": "A 2010 meta-analysis found the average effect close to zero; it seems to depend strongly on the situation."
+  "note": "A 2010 meta-analysis found the average effect close to zero; it seems to depend strongly on the situation.",
+  "theme": "shopping"
  },
  {
   "id": "present-bias",
@@ -330,7 +356,8 @@
   "study": "People demanded a much higher interest rate to wait one month for money than to wait one year or ten years.",
   "cite": "Thaler (1981)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "shopping"
  },
  {
   "id": "status-quo-bias",
@@ -339,7 +366,8 @@
   "study": "In decision experiments, people chose an option more often when it was presented as the current state. Employees also mostly kept their existing health plans even when better ones were offered.",
   "cite": "Samuelson & Zeckhauser (1988)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "work"
  },
  {
   "id": "default-effect",
@@ -348,7 +376,8 @@
   "study": "Consent to organ donation was dramatically higher in European countries with an opt-out default than in similar countries with an opt-in default.",
   "cite": "Johnson & Goldstein (2003)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "shopping"
  },
  {
   "id": "planning-fallacy",
@@ -357,7 +386,8 @@
   "study": "Students predicted their thesis would take about 34 days. It actually took about 56 days, and fewer than a third finished by their own estimate.",
   "cite": "Buehler, Griffin & Ross (1994)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "work"
  },
  {
   "id": "choice-supportive",
@@ -375,7 +405,8 @@
   "study": "Coffee-shop customers bought coffee more often the closer they got to a free drink on their loyalty card.",
   "cite": "Kivetz, Urminsky & Zheng (2006)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "shopping"
  },
  {
   "id": "endowed-progress",
@@ -384,7 +415,8 @@
   "study": "Car wash customers got a card needing 8 stamps, or a card needing 10 stamps with 2 already filled in. Same work. The head-start group completed their cards far more often (34% versus 19%).",
   "cite": "Nunes & Drèze (2006)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "shopping"
  },
  {
   "id": "labor-illusion",
@@ -393,7 +425,8 @@
   "study": "People preferred a travel search site that showed it was working, even with a longer wait, over one that showed results instantly.",
   "cite": "Buell & Norton (2011)",
   "evidence": "moderate",
-  "note": ""
+  "note": "",
+  "theme": "shopping"
  },
  {
   "id": "fresh-start",
@@ -411,7 +444,8 @@
   "study": "People chose tasks with a short deadline over tasks with a longer deadline and a bigger reward, even when both took the same effort.",
   "cite": "Zhu, Yang & Hsee (2018)",
   "evidence": "moderate",
-  "note": ""
+  "note": "",
+  "theme": "work"
  },
  {
   "id": "processing-fluency",
@@ -420,7 +454,8 @@
   "study": "Newly listed company stocks with easy-to-pronounce names outperformed stocks with hard-to-pronounce names shortly after going public.",
   "cite": "Alter & Oppenheimer (2006)",
   "evidence": "moderate",
-  "note": ""
+  "note": "",
+  "theme": "shopping"
  },
  {
   "id": "ostrich-effect",
@@ -447,7 +482,8 @@
   "study": "People held a hand in very cold water for 60 seconds, and in another trial for 60 seconds plus 30 more seconds at a slightly warmer temperature. Most chose to repeat the longer trial.",
   "cite": "Kahneman, Fredrickson, Schreiber & Redelmeier (1993)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "shopping"
  },
  {
   "id": "serial-position",
@@ -519,7 +555,8 @@
   "study": "Zeigarnik reported that people recalled interrupted tasks better than finished ones. Later research found that simply making a concrete plan for an unfinished task reduces those intrusive thoughts.",
   "cite": "Zeigarnik (1927); Masicampo & Baumeister (2011)",
   "evidence": "mixed",
-  "note": "The original memory advantage has been hard to replicate consistently."
+  "note": "The original memory advantage has been hard to replicate consistently.",
+  "theme": "work"
  },
  {
   "id": "misinformation-effect",
@@ -618,7 +655,8 @@
   "study": "People who were told how a historical event turned out rated that outcome as much more predictable than people who were not told.",
   "cite": "Fischhoff (1975)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "work"
  },
  {
   "id": "confirmation-bias",
@@ -717,7 +755,8 @@
   "study": "People rated made-up words and unfamiliar characters more positively the more often they had seen them before.",
   "cite": "Zajonc (1968)",
   "evidence": "strong",
-  "note": ""
+  "note": "",
+  "theme": "shopping"
  },
  {
   "id": "dunning-kruger",
@@ -726,7 +765,8 @@
   "study": "Students who scored lowest on tests of logic, grammar and humor estimated their performance far above their actual results.",
   "cite": "Kruger & Dunning (1999)",
   "evidence": "mixed",
-  "note": "Part of the pattern can be explained statistically; the robust finding is that almost everyone rates themselves above average."
+  "note": "Part of the pattern can be explained statistically; the robust finding is that almost everyone rates themselves above average.",
+  "theme": "work"
  },
  {
   "id": "gift-explicitness",
@@ -837,5 +877,174 @@
   "cite": "Nawijn, Marchand, Veenhoven & Vingerhoets (2010)",
   "note": "",
   "seasonal_only": true
+ },
+ {
+  "id": "myth-ten-percent",
+  "name": "The 10% Brain Myth",
+  "kind": "myth",
+  "myth": "We only use 10% of our brains.",
+  "gist": "Over a normal day you use virtually all of your brain; there is no unused 90%.",
+  "study": "Brain scans show activity across virtually every region over the course of a day, and damage to almost any part of the brain causes some loss of function. No study has ever found a silent 90%.",
+  "cite": "Beyerstein (1999)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "myth-learning-styles",
+  "name": "The Learning Styles Myth",
+  "kind": "myth",
+  "myth": "Everyone learns best in their own style: visual, auditory or hands-on.",
+  "gist": "People have preferences, but teaching to a preferred 'style' does not make them learn better.",
+  "study": "A review of the research looked for experiments that properly tested whether matching teaching to a person's learning style improves learning. It found virtually no evidence that it does.",
+  "cite": "Pashler, McDaniel, Rohrer & Bjork (2008)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "myth-left-right-brain",
+  "name": "The Left-Brain / Right-Brain Myth",
+  "kind": "myth",
+  "myth": "Creative people are right-brained, logical people are left-brained.",
+  "gist": "Some functions lean to one side, but people are not left-brained or right-brained overall.",
+  "study": "Researchers analysed brain scans of more than 1,000 people. Some networks were stronger on one side, but they found no evidence that individuals are overall left-brain or right-brain dominant.",
+  "cite": "Nielsen et al. (2013)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "myth-mozart",
+  "name": "The Mozart Effect Myth",
+  "kind": "myth",
+  "myth": "Listening to Mozart makes you smarter.",
+  "gist": "Music can briefly lift mood and alertness, but Mozart does not raise intelligence.",
+  "study": "The original study found a small, short-lived boost on one spatial task in college students. A later meta-analysis of the follow-up studies found little to no specific effect of Mozart.",
+  "cite": "Rauscher et al. (1993); Pietschnig, Voracek & Formann (2010)",
+  "evidence": "moderate",
+  "note": ""
+ },
+ {
+  "id": "myth-21-days",
+  "name": "The 21-Day Habit Myth",
+  "kind": "myth",
+  "myth": "It takes 21 days to form a habit.",
+  "gist": "Habits take longer, and how long varies a lot from person to person and habit to habit.",
+  "study": "96 volunteers repeated a new daily habit, such as drinking water with lunch or going for a run. It took a median of 66 days until the habit felt automatic, ranging from 18 to 254 days.",
+  "cite": "Lally, van Jaarsveld, Potts & Wardle (2010)",
+  "evidence": "moderate",
+  "note": "A single, fairly small study, but no study supports the 21-day figure."
+ },
+ {
+  "id": "myth-93-percent",
+  "name": "The 93% Body Language Myth",
+  "kind": "myth",
+  "myth": "93% of communication is nonverbal.",
+  "gist": "Words matter a lot; the famous figure comes from narrow experiments about single words and tone of voice.",
+  "study": "The 1967 experiments asked people to judge feelings from single words spoken in different tones of voice. Mehrabian himself has said the numbers do not apply to everyday conversation.",
+  "cite": "Mehrabian & Wiener (1967); Mehrabian & Ferris (1967)",
+  "evidence": "strong",
+  "note": "",
+  "theme": "work"
+ },
+ {
+  "id": "myth-venting",
+  "name": "The Venting Myth",
+  "kind": "myth",
+  "myth": "Letting your anger out, like hitting a pillow, makes it go away.",
+  "gist": "Venting tends to keep anger going; calming down works better.",
+  "study": "Angered participants hit a punching bag while thinking about the person who had annoyed them. Afterwards they were more aggressive, not less, than people who simply sat quietly.",
+  "cite": "Bushman (2002)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "myth-multitasking",
+  "name": "The Multitasking Myth",
+  "kind": "myth",
+  "myth": "Good multitaskers get more done.",
+  "gist": "The brain mostly switches between tasks, and every switch costs time.",
+  "study": "Participants switched between different tasks. Each switch cost extra time, and the cost was larger when the tasks were more complex.",
+  "cite": "Rubinstein, Meyer & Evans (2001)",
+  "evidence": "strong",
+  "note": "",
+  "theme": "work"
+ },
+ {
+  "id": "myth-eyes-lying",
+  "name": "The Lying-Eyes Myth",
+  "kind": "myth",
+  "myth": "You can tell someone is lying by the direction their eyes move.",
+  "gist": "Where someone looks says nothing reliable about whether they are lying.",
+  "study": "Researchers filmed people telling lies and truths and coded their eye movements. Eye direction did not differ between lies and truths, and people taught the 'rule' were no better at spotting liars.",
+  "cite": "Wiseman et al. (2012)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "myth-stanford-prison",
+  "name": "The Stanford Prison Experiment Myth",
+  "kind": "myth",
+  "myth": "The Stanford Prison Experiment proved ordinary people turn cruel when given power.",
+  "gist": "The famous study was far less clean than its legend; it cannot show that power alone makes people cruel.",
+  "study": "Archive recordings and documents show that the experimenters coached the 'guards' on how to behave. The study was never a controlled experiment and has not been replicated as told.",
+  "cite": "Le Texier (2019)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "myth-opposites-attract",
+  "name": "The Opposites Attract Myth",
+  "kind": "myth",
+  "myth": "Opposites attract.",
+  "gist": "On the whole, people are drawn to those who are similar to them.",
+  "study": "A meta-analysis combining hundreds of studies found that actual similarity in attitudes and personality was linked to attraction, especially when people interact.",
+  "cite": "Montoya, Horton & Kirchner (2008)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "myth-full-moon",
+  "name": "The Full Moon Myth",
+  "kind": "myth",
+  "myth": "People act stranger during a full moon.",
+  "gist": "Studies find no reliable link between the moon's phases and how people behave.",
+  "study": "A meta-analysis of 37 studies looked for links between the lunar cycle and unusual behavior. It found no reliable relationship.",
+  "cite": "Rotton & Kelly (1985)",
+  "evidence": "strong",
+  "note": ""
+ },
+ {
+  "id": "myth-power-posing",
+  "name": "The Power Pose Myth",
+  "kind": "myth",
+  "myth": "Standing like a superhero for two minutes changes your hormones and makes you more confident.",
+  "gist": "Posture may change how you feel a little, but the hormone and risk-taking claims did not hold up.",
+  "study": "A larger replication had people hold 'power poses'. It found no effects on stress or testosterone hormones and no effect on risk-taking, only a small effect on how powerful people said they felt.",
+  "cite": "Ranehill et al. (2015)",
+  "evidence": "moderate",
+  "note": "",
+  "theme": "work"
+ },
+ {
+  "id": "myth-marshmallow",
+  "name": "The Marshmallow Test Myth",
+  "kind": "myth",
+  "myth": "A child's ability to wait for a second marshmallow predicts their success in life.",
+  "gist": "Waiting ability is only weakly linked to later outcomes once family background is taken into account.",
+  "study": "A larger follow-up with a more diverse group of children found the link between waiting and later achievement was much smaller, and mostly explained by family background and early abilities.",
+  "cite": "Watts, Duncan & Quan (2018)",
+  "evidence": "moderate",
+  "note": ""
+ },
+ {
+  "id": "myth-subliminal-popcorn",
+  "name": "The Subliminal Popcorn Myth",
+  "kind": "myth",
+  "myth": "Flashing 'Eat popcorn' in a movie made sales jump.",
+  "gist": "The famous cinema experiment was never real.",
+  "study": "In 1957 a marketer claimed hidden messages in a film boosted popcorn and cola sales. He later admitted the data were made up; no such experiment was properly done.",
+  "cite": "Vicary (1957), admitted in 1962",
+  "evidence": "strong",
+  "note": "",
+  "theme": "shopping"
  }
 ]

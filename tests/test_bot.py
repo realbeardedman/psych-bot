@@ -43,12 +43,15 @@ class EffectsTests(unittest.TestCase):
                 self.assertTrue(e["note"], f"{e['id']}: mixed evidence needs a caveat")
 
     def test_rotation_uses_unused_effects_first(self):
+        myths = [e for e in bot.EFFECTS if e.get("kind") == "myth"]
         first = bot.next_effect([], dt.date(2026, 6, 1))
-        self.assertEqual(first["id"], bot.EFFECTS[0]["id"])
-        state = [{"effect": e["id"]} for e in bot.EFFECTS[:5]]
-        self.assertEqual(bot.next_effect(state, dt.date(2026, 6, 1))["id"], bot.EFFECTS[5]["id"])
-        all_used = [{"effect": e["id"]} for e in bot.EFFECTS]
-        self.assertEqual(bot.next_effect(all_used, dt.date(2026, 6, 1))["id"], bot.EFFECTS[0]["id"])   # oldest again
+        self.assertEqual(first["id"], myths[0]["id"])
+        state = [{"effect": m["id"]} for m in myths[:4]]          # 4 regular posts -> myth slot again
+        self.assertEqual(bot.next_effect(state, dt.date(2026, 6, 1))["id"], myths[4]["id"])
+        all_used = [{"effect": e["id"]} for e in bot.EFFECTS if not e.get("seasonal_only")]
+        all_used = all_used[: len(all_used) // 4 * 4]
+        oldest = bot.next_effect(all_used, dt.date(2026, 6, 1))
+        self.assertEqual(oldest["kind"], "myth")
 
 
 class SeasonTests(unittest.TestCase):
@@ -239,3 +242,36 @@ class CoverTest(unittest.TestCase):
             img = bot.slide_cover({"hook": "Why you're sure everyone noticed your bad hair day"}, a, 7)
             self.assertEqual(img.size, (bot.W, bot.H))
 
+
+
+class NicheRotationTest(unittest.TestCase):
+    def test_rotation_myth_shopping_myth_work(self):
+        kinds = []
+        state = []
+        for _ in range(4):
+            e = bot._next_regular(state)
+            kinds.append("myth" if e.get("kind") == "myth" else e.get("theme"))
+            state.append({"effect": e["id"]})
+        self.assertEqual(kinds, ["myth", "shopping", "myth", "work"])
+
+    def test_seasonal_and_news_posts_do_not_shift_rotation(self):
+        state = [{"effect": "gift-price", "season": "Christmas"}, {"effect": "anchoring", "news": True}]
+        self.assertEqual(bot._next_regular(state).get("kind"), "myth")
+
+    def test_myths_are_curated(self):
+        myths = [e for e in bot.EFFECTS if e.get("kind") == "myth"]
+        self.assertGreaterEqual(len(myths), 12)
+        for e in myths:
+            for k in ("id", "name", "myth", "gist", "study", "cite", "evidence"):
+                self.assertTrue(e.get(k), (e["id"], k))
+        self.assertEqual(len({e["id"] for e in bot.EFFECTS}), len(bot.EFFECTS))
+
+    def test_myth_numbers_allowed(self):
+        e = next(x for x in bot.EFFECTS if x["id"] == "myth-21-days")
+        self.assertEqual(bot.invented_numbers("Not 21 days but 66", e), [])
+        self.assertIn("Myth (popular claim, false)", bot.material(e))
+
+    def test_myth_slides_render(self):
+        e = next(x for x in bot.EFFECTS if x["id"] == "myth-ten-percent")
+        p = {"kind": "myth", "myth": e["myth"], "gist": e["gist"], "name": e["name"]}
+        self.assertEqual(bot.slide_name(p, 7).size, (bot.W, bot.H))

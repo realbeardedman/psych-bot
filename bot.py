@@ -241,6 +241,18 @@ def material(e):
         extra += (f"\nCurrent news (use it as the hook and everyday example, about ordinary people's behavior, "
                   f"no claims about specific real people): {e['news']['title']} ({e['news']['source']}). "
                   f"Angle: {e.get('angle', '')}")
+    if e.get("kind") == "myth":
+        extra += ("\nPost type: MYTH CHECK. The post debunks a popular claim with the study as the receipt. "
+                  "Hooks challenge the claim and never present it as true (e.g. 'That viral fact about ... is wrong'). "
+                  "scenario = where people typically hear or repeat this claim; mechanism = why the myth feels "
+                  "true and spreads; tips = what to believe or do instead.")
+        return (f"Myth (popular claim, false): {e['myth']}\nWhat is actually true: {e['gist']}\n"
+                f"Study (shown on its own slide): {e['study']}\nSource: {e['cite']}\n"
+                f"Evidence: {e['evidence']}{note}{extra}")
+    if e.get("theme"):
+        extra += {"shopping": "\nAngle: shopping and money – how this shows up when we buy, and how shops, apps "
+                              "and prices use it.",
+                  "work": "\nAngle: work life – meetings, emails, colleagues, bosses, remote work."}[e["theme"]]
     return (f"Effect: {e['name']}\nSummary: {e['gist']}\nStudy (shown on its own slide): {e['study']}\n"
             f"Source: {e['cite']}\nEvidence: {e['evidence']}{note}{extra}")
 
@@ -251,7 +263,7 @@ NUMBER = re.compile(r"\d+(?:[.,]\d+)?")
 def invented_numbers(text, e):
     """Numbers in the generated text that do not appear in the curated material."""
     allowed = set(NUMBER.findall(" ".join([e["name"], e["gist"], e["study"], e["cite"], e.get("note", ""),
-                                            (e.get("news") or {}).get("title", "")])))
+                                            e.get("myth", ""), (e.get("news") or {}).get("title", "")])))
     allowed |= {str(i) for i in range(1, 11)}          # small counts ("two tips", "3 a.m.") are fine
     return [n for n in NUMBER.findall(text) if n not in allowed]
 
@@ -317,13 +329,30 @@ def next_effect(state, day=None):
     return _next_regular(state)
 
 
+ROTATION = ["myth", "shopping", "myth", "work"]   # brand core: myths; fixed themes: shopping and work
+
+
+def _slot(state):
+    """Which kind of post is due, by the number of regular (non-seasonal, non-news) posts so far."""
+    n = sum(1 for p in state if not p.get("season") and not p.get("news") and p.get("effect"))
+    return ROTATION[n % len(ROTATION)]
+
+
+def _matches(e, slot):
+    if slot == "myth":
+        return e.get("kind") == "myth"
+    return e.get("theme") == slot and e.get("kind") != "myth"
+
+
 def _next_regular(state):
-    """The effect used longest ago (or never), in the fixed order of effects.json."""
+    """The due kind (myth / shopping / work); within it the entry used longest ago (or never),
+    in the fixed order of effects.json. Falls back to any non-seasonal entry."""
     last_used = {}
     for i, p in enumerate(state):
         if p.get("effect"):
             last_used[p["effect"]] = i
-    pool = [e for e in EFFECTS if not e.get("seasonal_only")] or EFFECTS
+    regular = [e for e in EFFECTS if not e.get("seasonal_only")] or EFFECTS
+    pool = [e for e in regular if _matches(e, _slot(state))] or regular
     return min(pool, key=lambda e: (last_used.get(e["id"], -1), EFFECTS.index(e)))
 
 
@@ -349,6 +378,7 @@ def write_post(e):
         "image_prompt": clean(draft.get("image_prompt")), "score": final.get("score"),
         "reason": final.get("reason", ""), "fallback": USED_FALLBACK,
         "season": e.get("season", ""), "news": e.get("news"),
+        "kind": e.get("kind", "effect"), "myth": e.get("myth", ""), "theme": e.get("theme", ""),
     }
 
 
@@ -513,6 +543,16 @@ def slide_cover(p, art, total):
 
 
 def slide_name(p, total):
+    if p.get("kind") == "myth":
+        img, d = base(2, total, "The viral claim")
+        D = CFG["design"]
+        mf, ml = fit(f"\u201c{p['myth']}\u201d", FONT_BLACK, 96, 54, TW, 5)
+        y = draw_lines(d, ml, mf, 330, D["ink"], factor=1.1)
+        lf = font(FONT_BOLD, 40)
+        d.text((M, y + 60), "ACTUALLY:", font=lf, fill=D["accent"])
+        gf, gl = fit(p["gist"], FONT_BOLD, 56, 36, TW, 6)
+        draw_lines(d, gl, gf, y + 125, D["ink"], factor=1.28)
+        return img
     img, d = base(2, total, "There's a name for this")
     D = CFG["design"]
     nf, nl = fit(p["name"], FONT_BLACK, 118, 64, TW, 4)
@@ -523,7 +563,7 @@ def slide_name(p, total):
 
 
 def slide_study(p, total):
-    img, d = base(4, total, "The study")
+    img, d = base(4, total, "The receipts" if p.get("kind") == "myth" else "The study")
     D = CFG["design"]
     cf, cl = fit(p["cite"], FONT_BOLD, 44, 30, TW, 3)
     y = draw_lines(d, cl, cf, 290, D["accent"])
@@ -539,7 +579,7 @@ def slide_study(p, total):
 
 
 def slide_tips(p, total):
-    img, d = base(6, total, "How to use it")
+    img, d = base(6, total, "What to do instead" if p.get("kind") == "myth" else "How to use it")
     D = CFG["design"]
     y = 310
     tips = p["tips"]
@@ -579,12 +619,13 @@ def slide_end(p, total):
 
 def render(p, art, folder):
     total = 7
+    myth = p.get("kind") == "myth"
     slides = [
         slide_cover(p, art, total),
         slide_name(p, total),
-        body_slide(3, total, "You've probably done this", p["scenario"]),
+        body_slide(3, total, "Where you've heard it" if myth else "You've probably done this", p["scenario"]),
         slide_study(p, total),
-        body_slide(5, total, "Why it happens", p["mechanism"]),
+        body_slide(5, total, "Why the myth sticks" if myth else "Why it happens", p["mechanism"]),
         slide_tips(p, total),
         slide_end(p, total),
     ]
@@ -831,7 +872,9 @@ def posted_today(state, now=None):
 def reserve(p):
     """Write the post to the history before uploading, so a crash can never cause a double post."""
     state = load_state()
-    entry = {k: p.get(k) for k in ("date", "effect", "name", "cite", "hook", "score", "fallback")}
+    entry = {k: p.get(k) for k in ("date", "effect", "name", "cite", "hook", "score", "fallback", "kind", "theme",
+                                    "season")}
+    entry["news"] = bool(p.get("news"))
     entry.update(status="reserved", posted=dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"))
     state.append(entry)
     save_json(STATE_FILE, state)

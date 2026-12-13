@@ -15,3 +15,9 @@ Settings → Actions → General → Workflow permissions: Read and write.
 The repository must be public (Instagram fetches carousel images by URL).
 
 Modes (Actions → Psychology carousel → Run workflow): `testlauf`, `posten`, `startpaket`, `warteschlange_posten`, `verbindung_pruefen`.
+
+## Niche (since 13 Dec 2026)
+- Brand core: **myth checks** – viral "psychology facts" debunked with the study as the receipt (`kind: "myth"` in effects.json, 15 curated myths).
+- Fixed themes: **shopping** and **work** (`theme` in effects.json).
+- Regular posts rotate myth → shopping → myth → work. Season effects and the Friday news hook come first and do not shift the rotation.
+
