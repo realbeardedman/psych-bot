@@ -12,6 +12,7 @@ on:
         type: choice
         default: testlauf
         options:
+          - geplant                # scheduled start from outside (Cloudflare Worker), like a cron
           - testlauf               # create 1 carousel and offer it for download, do NOT post
           - posten                 # create 1 carousel and publish it
           - startpaket             # create several carousels in queue/ for review, do NOT post
@@ -20,6 +21,9 @@ on:
       anzahl:
         description: "Number of carousels in the starter pack"
         default: "3"
+      zeitplan:
+        description: "Only for modus=geplant: which cron slot (e.g. 17 16 * * *)"
+        default: ""
 
 permissions:
   contents: write
@@ -35,14 +39,15 @@ env:
   IG_USER_ID: ${{ secrets.IG_USER_ID }}
   IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
   IG_EXPECTED_USERNAME: ${{ vars.IG_EXPECTED_USERNAME }}
-  SCHEDULED: ${{ github.event_name == 'schedule' }}
-  SCHEDULE: ${{ github.event.schedule }}
-  MODUS: ${{ github.event_name == 'schedule' && 'posten' || inputs.modus }}
+  SCHEDULED: ${{ github.event_name == 'schedule' || inputs.modus == 'geplant' }}
+  SCHEDULE: ${{ github.event.schedule || inputs.zeitplan }}
+  EVENT: ${{ github.event_name }}
+  MODUS: ${{ (github.event_name == 'schedule' || inputs.modus == 'geplant') && 'posten' || inputs.modus }}
 
 jobs:
   run:
     # Scheduled runs only when the repository variable AUTO_PUBLISH is "true".
-    if: github.event_name != 'schedule' || vars.AUTO_PUBLISH == 'true'
+    if: (github.event_name != 'schedule' && inputs.modus != 'geplant') || vars.AUTO_PUBLISH == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:

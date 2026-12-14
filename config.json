@@ -157,5 +157,6 @@
     ],
     "per_feed": 6
   },
-  "require_image": true
+  "require_image": true,
+  "max_delay_hours": null
 }

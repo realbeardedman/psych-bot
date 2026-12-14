@@ -82,10 +82,31 @@ def weekly_due(day, cfg, state):
     return True, f"Beitrag {this_week + 1} von {per_week} in dieser Woche"
 
 
-def decide(schedule, now, cfg, state):
+def too_late(schedule, now, cfg, event):
+    """GitHub startet Crons oft Stunden zu spät. Mit max_delay_hours werden solche Läufe übersprungen;
+    der Cloudflare-Worker startet pünktlich (event workflow_dispatch) und ist davon nicht betroffen."""
+    limit = cfg.get("max_delay_hours")
+    if limit is None or event != "schedule":
+        return None
+    tz = ZoneInfo(cfg.get("cron_timezone", "Europe/Berlin"))
+    local = now.astimezone(tz)
+    minute, hour = (int(x) for x in schedule.split()[:2])
+    planned = local.replace(hour=hour, minute=minute, second=0, microsecond=0)
+    if planned > local:
+        planned -= dt.timedelta(days=1)
+    delay = (local - planned).total_seconds() / 3600
+    if delay > float(limit):
+        return f"GitHub-Cron {delay:.1f} h zu spät (erlaubt {limit} h)"
+    return None
+
+
+def decide(schedule, now, cfg, state, event="schedule"):
     """Gibt (ja/nein, Begründung) zurück."""
     if not schedule:
         return True, "manuell gestartet"
+    late = too_late(schedule, now, cfg, event)
+    if late:
+        return False, late
     day = now.astimezone(BERLIN).date()
     weekly_hour = cfg.get("weekly_slot")
     if weekly_hour is not None and int(schedule.split()[1]) == int(weekly_hour):
@@ -110,7 +131,8 @@ def decide(schedule, now, cfg, state):
 
 if __name__ == "__main__":
     ok, reason = decide(os.environ.get("SCHEDULE", "").strip(), dt.datetime.now(dt.timezone.utc),
-                        load("config.json", {}), load("state/posted.json", []))
+                        load("config.json", {}), load("state/posted.json", []),
+                        os.environ.get("EVENT", "schedule"))
     print(("Lauf startet: " if ok else "Kein Post: ") + reason)
     out = os.environ.get("GITHUB_OUTPUT")
     if out:
