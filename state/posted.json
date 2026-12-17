@@ -21,5 +21,20 @@
   "status": "published",
   "posted": "2026-12-11T07:38+00:00",
   "media_id": "17933461998180838"
+ },
+ {
+  "date": "2026-12-17-1533",
+  "effect": "experiential-gifts",
+  "name": "The Experience Gift Effect",
+  "cite": "Chan & Mogilner (2017)",
+  "hook": "The reason a concert ticket beats a sweater",
+  "score": 9,
+  "fallback": true,
+  "kind": "effect",
+  "theme": "",
+  "season": "Christmas",
+  "news": false,
+  "status": "reserved",
+  "posted": "2026-12-17T15:33+00:00"
  }
 ]
