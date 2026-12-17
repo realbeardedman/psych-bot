@@ -105,4 +105,4 @@ jobs:
         run: |
           git add -A state queue media 2>/dev/null || true
           git diff --cached --quiet || git commit -m "carousel: ${MODUS} $(date -u +%F)"
-          git pull --rebase -q && git push
+          git pull --rebase --autostash -q && git push
