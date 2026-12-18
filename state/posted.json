@@ -37,5 +37,20 @@
   "status": "published",
   "posted": "2026-12-17T15:33+00:00",
   "media_id": "18190750186424009"
+ },
+ {
+  "date": "2026-12-18-1533",
+  "effect": "scarcity",
+  "name": "The Scarcity Effect",
+  "cite": "Worchel, Lee & Adewole (1975)",
+  "hook": "Why hard-to-get movie tickets suddenly feel so unmissable and valuable",
+  "score": 9,
+  "fallback": true,
+  "kind": "effect",
+  "theme": "shopping",
+  "season": "",
+  "news": true,
+  "status": "reserved",
+  "posted": "2026-12-18T15:33+00:00"
  }
 ]
