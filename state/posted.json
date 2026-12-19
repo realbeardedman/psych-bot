@@ -52,5 +52,20 @@
   "news": true,
   "status": "reserved",
   "posted": "2026-12-18T15:33+00:00"
+ },
+ {
+  "date": "2026-12-19-1529",
+  "effect": "gift-deadweight",
+  "name": "The Deadweight Loss of Christmas",
+  "cite": "Waldfogel (1993)",
+  "hook": "Why you feel guilty about that pricey Christmas present",
+  "score": 9,
+  "fallback": true,
+  "kind": "effect",
+  "theme": "",
+  "season": "Christmas",
+  "news": false,
+  "status": "reserved",
+  "posted": "2026-12-19T15:29+00:00"
  }
 ]
