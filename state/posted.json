@@ -67,5 +67,20 @@
   "news": false,
   "status": "reserved",
   "posted": "2026-12-19T15:29+00:00"
+ },
+ {
+  "date": "2026-12-20-1518",
+  "effect": "christmas-cards",
+  "name": "Reciprocity at Christmas",
+  "cite": "Kunz & Woolcott (1976)",
+  "hook": "Why you feel forced to reply to random holiday wishes",
+  "score": 8,
+  "fallback": false,
+  "kind": "effect",
+  "theme": "",
+  "season": "Christmas",
+  "news": false,
+  "status": "reserved",
+  "posted": "2026-12-20T15:18+00:00"
  }
 ]
