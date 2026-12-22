@@ -82,5 +82,20 @@
   "news": false,
   "status": "reserved",
   "posted": "2026-12-20T15:18+00:00"
+ },
+ {
+  "date": "2026-12-22-1526",
+  "effect": "anticipation",
+  "name": "The Joy of Anticipation",
+  "cite": "Van Boven & Ashworth (2007)",
+  "hook": "Why December feels more exciting than Christmas Day itself",
+  "score": 9,
+  "fallback": false,
+  "kind": "effect",
+  "theme": "",
+  "season": "Christmas",
+  "news": false,
+  "status": "reserved",
+  "posted": "2026-12-22T15:26+00:00"
  }
 ]
