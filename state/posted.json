@@ -97,5 +97,20 @@
   "news": false,
   "status": "reserved",
   "posted": "2026-12-22T15:26+00:00"
+ },
+ {
+  "date": "2026-12-23-1525",
+  "effect": "myth-ten-percent",
+  "name": "The 10% Brain Myth",
+  "cite": "Beyerstein (1999)",
+  "hook": "Why that viral claim about brain power is wrong",
+  "score": 8,
+  "fallback": false,
+  "kind": "myth",
+  "theme": "",
+  "season": "",
+  "news": false,
+  "status": "reserved",
+  "posted": "2026-12-23T15:26+00:00"
  }
 ]
