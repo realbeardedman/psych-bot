@@ -112,5 +112,20 @@
   "news": false,
   "status": "reserved",
   "posted": "2026-12-23T15:26+00:00"
+ },
+ {
+  "date": "2026-12-24-1517",
+  "effect": "illusion-of-transparency",
+  "name": "The Illusion of Transparency",
+  "cite": "Gilovich, Savitsky & Medvec (1998)",
+  "hook": "That shaky voice in your meeting was mostly invisible to everyone",
+  "score": 9,
+  "fallback": false,
+  "kind": "effect",
+  "theme": "work",
+  "season": "",
+  "news": false,
+  "status": "reserved",
+  "posted": "2026-12-24T15:18+00:00"
  }
 ]
