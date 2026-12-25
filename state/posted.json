@@ -127,5 +127,20 @@
   "news": false,
   "status": "reserved",
   "posted": "2026-12-24T15:18+00:00"
+ },
+ {
+  "date": "2026-12-25-1518",
+  "effect": "reminiscence-bump",
+  "name": "The Reminiscence Bump",
+  "cite": "Rubin, Wetzler & Nebes (1986)",
+  "hook": "There is a reason music from your youth hits differently forever",
+  "score": 8,
+  "fallback": false,
+  "kind": "effect",
+  "theme": "",
+  "season": "",
+  "news": true,
+  "status": "reserved",
+  "posted": "2026-12-25T15:18+00:00"
  }
 ]
