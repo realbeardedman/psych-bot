@@ -103,6 +103,6 @@ jobs:
       - name: Save state
         if: always() && steps.gate.outputs.run == 'true' && (env.MODUS == 'posten' || env.MODUS == 'startpaket' || env.MODUS == 'warteschlange_posten')
         run: |
-          git add -A state queue media 2>/dev/null || true
+          for d in state queue media; do [ -e "$d" ] && git add -A -- "$d"; done; true
           git diff --cached --quiet || git commit -m "carousel: ${MODUS} $(date -u +%F)"
           git pull --rebase --autostash -q && git push

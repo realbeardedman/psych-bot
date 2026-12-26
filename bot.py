@@ -872,8 +872,8 @@ def posted_today(state, now=None):
 def reserve(p):
     """Write the post to the history before uploading, so a crash can never cause a double post."""
     state = load_state()
-    entry = {k: p.get(k) for k in ("date", "effect", "name", "cite", "hook", "score", "fallback", "kind", "theme",
-                                    "season")}
+    entry = {k: p.get(k) for k in ("date", "effect", "name", "cite", "hook", "score", "fallback", "theme", "season")}
+    entry["post_type"] = p.get("kind", "effect")   # not "kind": schedule_plan.py reads "kind" as reel/carousel
     entry["news"] = bool(p.get("news"))
     entry.update(status="reserved", posted=dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"))
     state.append(entry)

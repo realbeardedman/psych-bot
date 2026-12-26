@@ -30,13 +30,13 @@
   "hook": "The reason a concert ticket beats a sweater",
   "score": 9,
   "fallback": true,
-  "kind": "effect",
   "theme": "",
   "season": "Christmas",
   "news": false,
   "status": "published",
   "posted": "2026-12-17T15:33+00:00",
-  "media_id": "18190750186424009"
+  "media_id": "18190750186424009",
+  "post_type": "effect"
  },
  {
   "date": "2026-12-18-1533",
@@ -46,12 +46,13 @@
   "hook": "Why hard-to-get movie tickets suddenly feel so unmissable and valuable",
   "score": 9,
   "fallback": true,
-  "kind": "effect",
   "theme": "shopping",
   "season": "",
   "news": true,
-  "status": "reserved",
-  "posted": "2026-12-18T15:33+00:00"
+  "status": "published",
+  "posted": "2026-12-18T15:33+00:00",
+  "post_type": "effect",
+  "media_id": "18202476775397221"
  },
  {
   "date": "2026-12-19-1529",
@@ -61,12 +62,13 @@
   "hook": "Why you feel guilty about that pricey Christmas present",
   "score": 9,
   "fallback": true,
-  "kind": "effect",
   "theme": "",
   "season": "Christmas",
   "news": false,
-  "status": "reserved",
-  "posted": "2026-12-19T15:29+00:00"
+  "status": "published",
+  "posted": "2026-12-19T15:29+00:00",
+  "post_type": "effect",
+  "media_id": "18120424196595830"
  },
  {
   "date": "2026-12-20-1518",
@@ -76,12 +78,13 @@
   "hook": "Why you feel forced to reply to random holiday wishes",
   "score": 8,
   "fallback": false,
-  "kind": "effect",
   "theme": "",
   "season": "Christmas",
   "news": false,
-  "status": "reserved",
-  "posted": "2026-12-20T15:18+00:00"
+  "status": "published",
+  "posted": "2026-12-20T15:18+00:00",
+  "post_type": "effect",
+  "media_id": "17998941426096881"
  },
  {
   "date": "2026-12-22-1526",
@@ -91,12 +94,13 @@
   "hook": "Why December feels more exciting than Christmas Day itself",
   "score": 9,
   "fallback": false,
-  "kind": "effect",
   "theme": "",
   "season": "Christmas",
   "news": false,
-  "status": "reserved",
-  "posted": "2026-12-22T15:26+00:00"
+  "status": "published",
+  "posted": "2026-12-22T15:26+00:00",
+  "post_type": "effect",
+  "media_id": "17875142367660301"
  },
  {
   "date": "2026-12-23-1525",
@@ -106,12 +110,13 @@
   "hook": "Why that viral claim about brain power is wrong",
   "score": 8,
   "fallback": false,
-  "kind": "myth",
   "theme": "",
   "season": "",
   "news": false,
-  "status": "reserved",
-  "posted": "2026-12-23T15:26+00:00"
+  "status": "published",
+  "posted": "2026-12-23T15:26+00:00",
+  "post_type": "myth",
+  "media_id": "17992269432084839"
  },
  {
   "date": "2026-12-24-1517",
@@ -121,12 +126,13 @@
   "hook": "That shaky voice in your meeting was mostly invisible to everyone",
   "score": 9,
   "fallback": false,
-  "kind": "effect",
   "theme": "work",
   "season": "",
   "news": false,
-  "status": "reserved",
-  "posted": "2026-12-24T15:18+00:00"
+  "status": "published",
+  "posted": "2026-12-24T15:18+00:00",
+  "post_type": "effect",
+  "media_id": "18153608542602924"
  },
  {
   "date": "2026-12-25-1518",
@@ -136,11 +142,12 @@
   "hook": "There is a reason music from your youth hits differently forever",
   "score": 8,
   "fallback": false,
-  "kind": "effect",
   "theme": "",
   "season": "",
   "news": true,
-  "status": "reserved",
-  "posted": "2026-12-25T15:18+00:00"
+  "status": "published",
+  "posted": "2026-12-25T15:18+00:00",
+  "post_type": "effect",
+  "media_id": "18112560251460165"
  }
 ]

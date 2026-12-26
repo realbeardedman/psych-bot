@@ -287,3 +287,14 @@ class LatenessGateTest(unittest.TestCase):
         self.assertIsNone(sp.too_late("17 17 * * *", now, {}, "schedule"))
         on_time = dt.datetime(2026, 12, 15, 16, 40, tzinfo=dt.timezone.utc)   # 17:40 Berlin
         self.assertIsNone(sp.too_late("17 17 * * *", on_time, cfg, "schedule"))
+
+
+class GateCountsAllCarouselsTest(unittest.TestCase):
+    def test_state_entries_count_for_weekly_plan(self):
+        import schedule_plan as sp
+        p = {"date": "x", "effect": "scarcity", "kind": "effect", "news": None}
+        entry = {k: p.get(k) for k in ("date", "effect")}
+        entry["post_type"] = p.get("kind", "effect")
+        entry["posted"] = "2026-12-22T15:26+00:00"
+        ok, why = sp.weekly_due(dt.date(2026, 12, 23), {"post_days": [1, 4], "posts_per_week": 2}, [entry])
+        self.assertFalse(ok, why)
